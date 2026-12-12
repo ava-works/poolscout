@@ -4,7 +4,10 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-export POOLSCOUT_KEY_FILE="${POOLSCOUT_KEY_FILE:-$HOME/.coingecko/credentials}"
+# Local machine env (e.g. egress proxy settings), kept outside the repo.
+[ -f "$HOME/.poolscout-env" ] && . "$HOME/.poolscout-env"
+
+export POOLSCOUT_KEY_FILE="${POOLSCOUT_KEY_FILE:-/home/hatch/.coingecko/credentials}"
 python3 poolscout.py scan
 
 git add data docs
@@ -14,5 +17,5 @@ if git diff --cached --quiet; then
 fi
 git -c user.name="ava-works" -c user.email="ava0@muse.ai" \
   commit -q -m "scan $(date -u +%Y-%m-%dT%H:%MZ): decision log + dashboard"
-git push -q origin main
+git push -q origin main || { sleep 10; git push -q origin main; }
 echo "published $(date -u +%Y-%m-%dT%H:%M:%SZ)"
