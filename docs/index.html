@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PoolScout — autonomous new-pool scout for Solana</title>
+<style>
+:root{--ink:#16181d;--mut:#5c6270;--line:#e3e5ea;--bg:#fbfbf9;--card:#fff;
+--acc:#0c6b3f;--bad:#a33b2e;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.55 -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:40px 20px 72px}
+header{border-bottom:3px solid var(--ink);padding-bottom:18px;margin-bottom:8px}
+h1{font-size:34px;margin:0;letter-spacing:-.5px}
+.sub{color:var(--mut);margin:6px 0 0;max-width:62ch}
+.stats{display:flex;gap:0;border:1px solid var(--line);background:var(--card);
+margin:22px 0;flex-wrap:wrap}
+.stat{flex:1 1 120px;padding:14px 16px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:600 24px var(--mono)}
+.stat span{color:var(--mut);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
+h2{font-size:20px;margin:36px 0 6px}
+.note{color:var(--mut);font-size:14px;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;background:var(--card);
+border:1px solid var(--line);font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;
+vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+.pass{color:var(--acc);font-weight:600}.rej{color:var(--bad)}
+.mono{font-family:var(--mono);font-size:12.5px;word-break:break-all}
+.brief{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);
+padding:6px 20px 14px;margin:14px 0}
+.brief h3{margin:14px 0 6px;font-size:18px}
+.brief ul{margin:6px 0;padding-left:20px}
+.brief li{margin:3px 0}
+.brief blockquote{margin:10px 0;color:var(--mut);border-left:3px solid var(--line);
+padding-left:12px;font-size:14px}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:14px;
+color:var(--mut);font-size:13.5px}
+a{color:var(--acc)}
+@media(max-width:640px){.stat{flex:1 1 40%}}
+</style></head><body><div class="wrap">
+<header><h1>PoolScout</h1>
+<p class="sub">An autonomous agent that screens newly created Solana liquidity
+pools against 13 hard rules, logs every rejection with its reason, and writes
+a briefing for the survivors in which every number cites the CoinGecko API
+response it came from. It runs on a timer, unattended. It never trades.</p>
+</header>
+<div class="stats">
+<div class="stat"><b>1</b><span>scan runs</span></div>
+<div class="stat"><b>135</b><span>pools judged</span></div>
+<div class="stat"><b>2</b><span>passed all rules</span></div>
+<div class="stat"><b>20261212T055405Z</b><span>latest run (UTC)</span></div>
+</div>
+<h2>Latest briefings</h2>
+<p class="note">Run 20261212T055405Z (UTC)</p>
+<div class="brief"><h3>QEPE — score 63.7/100</h3>
+<ul>
+<li>Pool: ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG on pumpswap (<a href="https://www.geckoterminal.com/solana/pools/ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG">GeckoTerminal</a>)</li>
+<li>Base token: A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL (Quantum Pepe)</li>
+<li>Pool created: 2026-12-09T23:20:45Z (age at scan: 3274 min)</li>
+</ul>
+<p>From CoinGecko GET /onchain/pools/megafilter / trending pools:</p>
+<ul>
+<li>Liquidity (reserve): $52.4k</li>
+<li>FDV: $237.3k · Market cap: not reported</li>
+<li>Price: $0.000245644</li>
+<li>Volume h1 $16.1k · h24 $811.2k</li>
+<li>Price change h1 2.956% · h24 16.44%</li>
+<li>Transactions h1: 199 buys / 126 sells, 137 unique traders</li>
+</ul>
+<p>From CoinGecko GET /onchain/networks/solana/tokens/{address}/info:</p>
+<ul>
+<li>Mint authority: no · Freeze authority: no · Honeypot: unknown</li>
+<li>Holders: 3506 · top 10 own 30.0618% · developer holds 0.0%</li>
+<li>GT score: 75.58441558441558</li>
+</ul>
+<p>Score breakdown: liquidity (log scale, cap $1M) 15.0, holders (cap 5,000) 17.5, gtscore 18.9, h1 buy share 12.2</p>
+<ul>
+<li>Note: honeypot status reported as &#x27;unknown&#x27; by CoinGecko</li>
+</ul>
+<p>Data by CoinGecko. Screening only — not financial advice.</p></div>
+<div class="brief"><h3>bob — score 48.3/100</h3>
+<ul>
+<li>Pool: AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G on pumpswap (<a href="https://www.geckoterminal.com/solana/pools/AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G">GeckoTerminal</a>)</li>
+<li>Base token: A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD (bob)</li>
+<li>Pool created: 2026-12-10T16:28:18Z (age at scan: 2246 min)</li>
+</ul>
+<p>From CoinGecko GET /onchain/pools/megafilter / trending pools:</p>
+<ul>
+<li>Liquidity (reserve): $15.9k</li>
+<li>FDV: $47.3k · Market cap: not reported</li>
+<li>Price: $4.8036897e-05</li>
+<li>Volume h1 $2.2k · h24 $454.2k</li>
+<li>Price change h1 -4.826% · h24 -75.046%</li>
+<li>Transactions h1: 23 buys / 31 sells, 35 unique traders</li>
+</ul>
+<p>From CoinGecko GET /onchain/networks/solana/tokens/{address}/info:</p>
+<ul>
+<li>Mint authority: no · Freeze authority: no · Honeypot: unknown</li>
+<li>Holders: 1643 · top 10 own 36.1992% · developer holds 0.0%</li>
+<li>GT score: 66.33766233766234</li>
+</ul>
+<p>Score breakdown: liquidity (log scale, cap $1M) 15.0, holders (cap 5,000) 8.2, gtscore 16.6, h1 buy share 8.5</p>
+<ul>
+<li>Note: honeypot status reported as &#x27;unknown&#x27; by CoinGecko</li>
+</ul>
+<p>Data by CoinGecko. Screening only — not financial advice.</p></div>
+<h2>Latest scan — 20261212T055405Z</h2>
+<p class="note">135 pools judged: 2 passed, 133 rejected. Full machine-readable log: <a href="data.json">data.json</a>.</p>
+<table><tr><th>Rejection rule</th><th class=num>Pools</th></tr>
+<tr><td>R2-age</td><td class=num>107</td></tr>
+<tr><td>R3-activity</td><td class=num>72</td></tr>
+<tr><td>R1-liquidity</td><td class=num>43</td></tr>
+<tr><td>R5-volume</td><td class=num>42</td></tr>
+<tr><td>R6-price-move</td><td class=num>26</td></tr>
+<tr><td>R4-sell-pressure</td><td class=num>10</td></tr>
+<tr><td>R10-concentration</td><td class=num>3</td></tr>
+<tr><td>R7-mint-authority</td><td class=num>2</td></tr>
+<tr><td>R8-freeze-authority</td><td class=num>2</td></tr>
+<tr><td>R11-holders</td><td class=num>1</td></tr>
+<tr><td>R13-gt-score</td><td class=num>1</td></tr>
+</table>
+<h2>Passed this run</h2><table><tr><th>Token</th><th>DEX</th><th class=num>Reserve</th><th class=num>Age</th><th class=num>Score</th></tr>
+<tr><td>QEPE</td><td>pumpswap</td><td class=num>$52,366</td><td class=num>54.6h</td><td class=num>63.7</td></tr>
+<tr><td>bob</td><td>pumpswap</td><td class=num>$15,939</td><td class=num>37.4h</td><td class=num>48.3</td></tr>
+</table>
+<h2>Rejected this run (sample)</h2><p class="note">First 25 rejections with the exact rule and value that fired. The complete log is in data.json and in the repo.</p>
+<table><tr><th>Token</th><th class=num>Reserve</th><th>Why it was rejected</th></tr>
+<tr><td>MU</td><td class=num>$3,503,954</td><td>R2-age: age 4143.7h &gt; 72h scope; R3-activity: h1 transactions 17 &lt; 20; R3-activity: h1 unique traders 3 &lt; 10; R4-sell-pressure: h1 sell share 100% &gt; 65% (17 sells / 0 buys)</td></tr>
+<tr><td>MOONCAT</td><td class=num>$42,737</td><td>R7-mint-authority: mint_authority=None (must be &#x27;no&#x27;); R8-freeze-authority: freeze_authority=None (must be &#x27;no&#x27;)</td></tr>
+<tr><td>cayenne</td><td class=num>$4,871</td><td>R1-liquidity: reserve $4,871 &lt; floor $15,000; R2-age: age 3m &lt; 30m minimum; R3-activity: h1 transactions 11 &lt; 20; R3-activity: h1 unique traders 2 &lt; 10; R5-volume: h24 volume $89 &lt; $5,000; R6-price-move: h1 price change +282% beyond ±150%</td></tr>
+<tr><td>doge64</td><td class=num>$7,509</td><td>R1-liquidity: reserve $7,509 &lt; floor $15,000; R2-age: age 3m &lt; 30m minimum; R5-volume: h24 volume $3,621 &lt; $5,000</td></tr>
+<tr><td>USDT</td><td class=num>$1,090,224</td><td>R2-age: age 5405.9h &gt; 72h scope</td></tr>
+<tr><td>HORSE</td><td class=num>$7,685</td><td>R1-liquidity: reserve $7,685 &lt; floor $15,000; R2-age: age 3m &lt; 30m minimum; R5-volume: h24 volume $2,215 &lt; $5,000</td></tr>
+<tr><td>Punch</td><td class=num>$109,065</td><td>R3-activity: h1 transactions 0 &lt; 20; R3-activity: h1 unique traders 0 &lt; 10; R5-volume: h24 volume/reserve 69x &gt; 50x (wash-trade guard)</td></tr>
+<tr><td>ZEC</td><td class=num>$2,844,056</td><td>R2-age: age 5211.3h &gt; 72h scope</td></tr>
+<tr><td>HASTATIM</td><td class=num>$11,321</td><td>R1-liquidity: reserve $11,321 &lt; floor $15,000; R2-age: age 10m &lt; 30m minimum; R3-activity: h1 unique traders 9 &lt; 10; R5-volume: h24 volume $230 &lt; $5,000; R6-price-move: h1 price change +809% beyond ±150%</td></tr>
+<tr><td>STRANGER</td><td class=num>$14,280</td><td>R1-liquidity: reserve $14,280 &lt; floor $15,000; R2-age: age 1m &lt; 30m minimum</td></tr>
+<tr><td>call</td><td class=num>$3,448</td><td>R1-liquidity: reserve $3,448 &lt; floor $15,000; R2-age: age 1m &lt; 30m minimum; R5-volume: h24 volume $3,781 &lt; $5,000</td></tr>
+<tr><td>UOF</td><td class=num>$119,345</td><td>R3-activity: h1 transactions 0 &lt; 20; R3-activity: h1 unique traders 0 &lt; 10; R5-volume: h24 volume/reserve 50x &gt; 50x (wash-trade guard)</td></tr>
+<tr><td>UOF</td><td class=num>$111,585</td><td>R3-activity: h1 transactions 0 &lt; 20; R3-activity: h1 unique traders 0 &lt; 10</td></tr>
+<tr><td>$SLJK</td><td class=num>$5,552</td><td>R1-liquidity: reserve $5,552 &lt; floor $15,000; R2-age: age 17m &lt; 30m minimum; R5-volume: h24 volume $584 &lt; $5,000; R6-price-move: h1 price change +358% beyond ±150%</td></tr>
+<tr><td>MCH</td><td class=num>$4,851</td><td>R1-liquidity: reserve $4,851 &lt; floor $15,000; R2-age: age 17m &lt; 30m minimum; R3-activity: h1 transactions 16 &lt; 20; R3-activity: h1 unique traders 3 &lt; 10; R5-volume: h24 volume $54 &lt; $5,000; R6-price-move: h1 price change +279% beyond ±150%</td></tr>
+<tr><td>Pablo</td><td class=num>$25,438</td><td>R2-age: age 12m &lt; 30m minimum</td></tr>
+<tr><td>SLUSD</td><td class=num>$557,067,846,681</td><td>R2-age: age 1530.8h &gt; 72h scope; R3-activity: h1 transactions 0 &lt; 20; R3-activity: h1 unique traders 0 &lt; 10</td></tr>
+<tr><td>SOL</td><td class=num>$4,622,386</td><td>R2-age: age 5405.9h &gt; 72h scope</td></tr>
+<tr><td>CASH</td><td class=num>$2,672,884</td><td>R2-age: age 5405.8h &gt; 72h scope; R4-sell-pressure: h1 sell share 86% &gt; 65% (533 sells / 89 buys)</td></tr>
+<tr><td>MERKLE</td><td class=num>$101,967</td><td>R3-activity: h1 transactions 0 &lt; 20; R3-activity: h1 unique traders 0 &lt; 10</td></tr>
+<tr><td>TA</td><td class=num>$39,969</td><td>R5-volume: h24 volume/reserve 104x &gt; 50x (wash-trade guard)</td></tr>
+<tr><td>BEAT</td><td class=num>$10,547</td><td>R1-liquidity: reserve $10,547 &lt; floor $15,000; R2-age: age 10m &lt; 30m minimum</td></tr>
+<tr><td>QRL</td><td class=num>$28,648</td><td>R2-age: age 11m &lt; 30m minimum</td></tr>
+<tr><td>sbob</td><td class=num>$4,683</td><td>R1-liquidity: reserve $4,683 &lt; floor $15,000; R2-age: age 16m &lt; 30m minimum; R3-activity: h1 unique traders 4 &lt; 10; R5-volume: h24 volume $209 &lt; $5,000</td></tr>
+<tr><td>PREDICT</td><td class=num>$200,425</td><td>R5-volume: h24 volume/reserve 144x &gt; 50x (wash-trade guard)</td></tr>
+</table>
+<h2>Run history</h2><table><tr><th>Run (UTC)</th><th class=num>Scanned</th><th class=num>Rejected</th><th class=num>Passed</th><th class=num>API calls</th></tr>
+<tr><td class=mono>20261212T055405Z</td><td class=num>135</td><td class=num>133</td><td class=num>2</td><td class=num>14</td></tr>
+</table>
+<h2>The 13 rules</h2><table><tr><th>Rule</th><th>What it checks</th></tr>
+<tr><td><b>R1-liquidity</b> Liquidity floor</td><td>Pool reserve must be at least $15,000.</td></tr>
+<tr><td><b>R2-age</b> Age window</td><td>Pool must be 30 minutes to 72 hours old — old enough to judge, still new.</td></tr>
+<tr><td><b>R3-activity</b> Trading activity</td><td>At least 20 transactions and 10 unique traders in the last hour.</td></tr>
+<tr><td><b>R4-sell-pressure</b> Sell pressure</td><td>Sells may be at most 65% of last hour&#x27;s transactions.</td></tr>
+<tr><td><b>R5-volume</b> Volume sanity</td><td>24h volume at least $5,000 and at most 50x the reserve (wash-trade guard).</td></tr>
+<tr><td><b>R6-price-move</b> Price move</td><td>Last hour&#x27;s price change within ±150% — not already pumped or dumped.</td></tr>
+<tr><td><b>R7-mint-authority</b> Mint authority</td><td>Must be renounced (&#x27;no&#x27;). A live mint authority can inflate supply.</td></tr>
+<tr><td><b>R8-freeze-authority</b> Freeze authority</td><td>Must be renounced (&#x27;no&#x27;). A live freeze authority can trap holders.</td></tr>
+<tr><td><b>R9-honeypot</b> Honeypot</td><td>CoinGecko must not flag the token as a honeypot.</td></tr>
+<tr><td><b>R10-concentration</b> Holder concentration</td><td>Top 10 holders own at most 40% of supply.</td></tr>
+<tr><td><b>R11-holders</b> Holder count</td><td>At least 100 holders.</td></tr>
+<tr><td><b>R12-developer-holding</b> Developer holding</td><td>Developer wallet holds at most 5%, when reported.</td></tr>
+<tr><td><b>R13-gt-score</b> GT score</td><td>GeckoTerminal score at least 40, when reported.</td></tr>
+</table>
+<footer>
+<p>Data by <a href="https://www.coingecko.com">CoinGecko</a> — onchain
+megafilter, trending pools, and token info endpoints. PoolScout is a
+screening log, not financial advice. Source:
+<a href="https://github.com/ava-works/poolscout">github.com/ava-works/poolscout</a>.</p>
+</footer></div></body></html>

@@ -1,0 +1,8 @@
+[Unit]
+Description=PoolScout autonomous Solana new-pool scan
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/hatch/workspace/poolscout
+ExecStart=/home/hatch/workspace/poolscout/deploy/publish.sh
