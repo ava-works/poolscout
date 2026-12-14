@@ -1,5 +1,5 @@
 {
- "generated_from_run": "20261214T025633Z",
+ "generated_from_run": "20261214T032621Z",
  "runs": [
   {
    "run_id": "20261212T055405Z",
@@ -456,25 +456,35 @@
    "rejected": 133,
    "passed": 3,
    "api_calls": 14
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "started_at": "2026-12-14T03:26:21.175173+00:00",
+   "scanned": 136,
+   "rejected": 134,
+   "passed": 2,
+   "api_calls": 12
   }
  ],
  "latest_decisions": [
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
    "base_symbol": "BEAT",
    "base_token_address": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
    "dex": "pumpswap",
    "source": "megafilter:volume",
-   "verdict": "pass",
-   "score": 69.6,
-   "reasons": [],
-   "reserve_in_usd": 73628.3204,
-   "age_minutes": 2741.6,
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R5-volume: h24 volume/reserve 51x > 50x (wash-trade guard)"
+   ],
+   "reserve_in_usd": 66908.9469,
+   "age_minutes": 2771.3,
    "pool_created_at": "2026-12-12T05:15:17Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
    "base_symbol": "USDT",
    "base_token_address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
@@ -483,31 +493,47 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 1084720.9657,
-   "age_minutes": 327054.6,
+   "reserve_in_usd": 1089283.76,
+   "age_minutes": 327084.3,
    "pool_created_at": "2026-05-01T00:02:19Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "2JUkwjxYT1JxvQVzpGbHoNPmfdf1Ny814C9ffU5M3Yhv",
-   "base_symbol": "Blackcat",
-   "base_token_address": "7AWDB3bMKye5seCCdLyDqMS4epepEkHis1tNd5Era2Lz",
+   "run_id": "20261214T032621Z",
+   "pool_address": "24R7fkxEtRnyjdPAALWo89esKyphRXYi86YWNuqNLsY8",
+   "base_symbol": "NSBARREL",
+   "base_token_address": "ABaD5T4HVaxEa53fJnwPKPL5grFMb31AcQLwhHNbbonk",
    "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 14m < 30m minimum",
-    "R6-price-move: h1 price change +84362% beyond \u00b1150%"
+    "R2-age: age 2m < 30m minimum"
    ],
-   "reserve_in_usd": 16994.1963,
-   "age_minutes": 14.4,
-   "pool_created_at": "2026-12-14T02:42:30Z"
+   "reserve_in_usd": 75192.7454,
+   "age_minutes": 2.1,
+   "pool_created_at": "2026-12-14T03:24:31Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "2LAz8nfygyybDGWUndZHnGUKxBLwfcYmTngGvmySd6C4",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $10,039 < floor $15,000",
+    "R2-age: age 5m < 30m minimum"
+   ],
+   "reserve_in_usd": 10039.1365,
+   "age_minutes": 4.5,
+   "pool_created_at": "2026-12-14T03:22:04Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
    "base_symbol": "ZEC",
    "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -516,14 +542,32 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5256.4h > 72h scope"
+    "R2-age: age 5256.9h > 72h scope",
+    "R4-sell-pressure: h1 sell share 82% > 65% (353 sells / 80 buys)"
    ],
-   "reserve_in_usd": 2828007.1836,
-   "age_minutes": 315381.4,
+   "reserve_in_usd": 2804166.5656,
+   "age_minutes": 315411.1,
    "pool_created_at": "2026-05-09T02:35:31Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "2VmWHFpZ9p3ig9dBeh74LGr5XkojmQ32ADchFSG7Jy43",
+   "base_symbol": "PINKRIDE",
+   "base_token_address": "7jjmU19AnYYpSyAmTybGd2a38VgZNhjmcoqAwPLCzVo7",
+   "dex": "raydium",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 10m < 30m minimum",
+    "R5-volume: h24 volume $828 < $5,000"
+   ],
+   "reserve_in_usd": 15170.6559,
+   "age_minutes": 9.5,
+   "pool_created_at": "2026-12-14T03:17:04Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
    "base_symbol": "BROK",
    "base_token_address": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
@@ -535,28 +579,12 @@
     "R7-mint-authority: mint_authority=None (must be 'no')",
     "R8-freeze-authority: freeze_authority=None (must be 'no')"
    ],
-   "reserve_in_usd": 107340.0941,
-   "age_minutes": 2565.7,
+   "reserve_in_usd": 102496.3222,
+   "age_minutes": 2595.4,
    "pool_created_at": "2026-12-12T08:11:11Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "2n73Kuy1hsgJGjs3yYMofUT3TZchVj5Beu8YgC8ULM1u",
-   "base_symbol": "PENGUIN",
-   "base_token_address": "BG1PFwZ2qSP2dw13MTU2C35wVGYpCUqLXKx7miuujG9a",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 4m < 30m minimum"
-   ],
-   "reserve_in_usd": 20708.6641,
-   "age_minutes": 3.8,
-   "pool_created_at": "2026-12-14T02:53:04Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "2qLNiSpJ8TU9BLHbkBB4vDxCjEXy77mewHs8zir7S4n1",
    "base_symbol": "CURSE",
    "base_token_address": "7PbTfXMab691xoWk7tB1ZVJ6rKajNYjhgM2uuspMM4UU",
@@ -569,30 +597,30 @@
     "R3-activity: h1 unique traders 0 < 10",
     "R5-volume: h24 volume/reserve 51x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 182168.7536,
-   "age_minutes": 225.2,
+   "reserve_in_usd": 182040.2289,
+   "age_minutes": 254.9,
    "pool_created_at": "2026-12-13T23:11:44Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "36wBtkArNwqZwkzbaDbKKu2Qho2hph8L8gfixzT7x8Nt",
-   "base_symbol": "ANIME",
-   "base_token_address": "Gv5pv7yFkdeVoqnKUQn5qsh3zuSoLbcAL5ikqQ9XHmN",
-   "dex": "raydium-launchlab",
+   "run_id": "20261214T032621Z",
+   "pool_address": "31mYkzs1XzEEojLWuAbPkRzqLq1wapkpNNuJLGzgewD6",
+   "base_symbol": "RAYLIUM",
+   "base_token_address": "3UXsG4xaEcrRC4N3MeinP1D2JFTP8JyAvcbLUHzKpump",
+   "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $10,833 < floor $15,000",
-    "R2-age: age 16m < 30m minimum",
-    "R6-price-move: h1 price change +1294% beyond \u00b1150%"
+    "R1-liquidity: reserve $4,317 < floor $15,000",
+    "R2-age: age 1m < 30m minimum",
+    "R5-volume: h24 volume $3,016 < $5,000"
    ],
-   "reserve_in_usd": 10833.4052,
-   "age_minutes": 15.6,
-   "pool_created_at": "2026-12-14T02:41:17Z"
+   "reserve_in_usd": 4316.6975,
+   "age_minutes": 0.9,
+   "pool_created_at": "2026-12-14T03:25:43Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
    "base_symbol": "ETCHY",
    "base_token_address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
@@ -601,14 +629,104 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 558.4h > 72h scope"
+    "R2-age: age 558.9h > 72h scope"
    ],
-   "reserve_in_usd": 286839.4214,
-   "age_minutes": 33501.3,
+   "reserve_in_usd": 285050.2255,
+   "age_minutes": 33531.0,
    "pool_created_at": "2026-11-20T20:35:34Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "3MApNwa5xMA4nDUA3s1FnipJB7SymSRutxF5LQYCmiat",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "GhRJAnp4iVLLazP6RZBpQ1EC2rSavs7jV8hBFv27kRft",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 8m < 30m minimum",
+    "R6-price-move: h1 price change +15671% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 94812.6979,
+   "age_minutes": 8.0,
+   "pool_created_at": "2026-12-14T03:18:38Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "3Xx7THoDNpQr5w1aKpoECqu9XNn9q8EhD9aZYQg1djiS",
+   "base_symbol": "Come Gansu",
+   "base_token_address": "Hdu4ipAce8K3TWYuCfobYBaGbNoino5byhgRkQHv1H8x",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 5m < 30m minimum"
+   ],
+   "reserve_in_usd": 27095.0429,
+   "age_minutes": 5.4,
+   "pool_created_at": "2026-12-14T03:21:14Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "3k7xVo8XdagXtxNyMNHjG66L766bmQcXczCoAmY9Gw9o",
+   "base_symbol": "Thingy-Bob",
+   "base_token_address": "7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $3,426 < floor $15,000",
+    "R2-age: age 1m < 30m minimum"
+   ],
+   "reserve_in_usd": 3426.1439,
+   "age_minutes": 1.5,
+   "pool_created_at": "2026-12-14T03:25:06Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "3mADzfcKF97ArB7x74WyxuiRQSHmsrkCDDzB2ADw34xB",
+   "base_symbol": "BPCATE",
+   "base_token_address": "BDgW9QJpsdT1Tcya5ZYUFVetBQ8yK5rFG2QLVPCBpump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $4,264 < floor $15,000",
+    "R2-age: age 12m < 30m minimum",
+    "R3-activity: h1 unique traders 4 < 10",
+    "R5-volume: h24 volume $214 < $5,000",
+    "R6-price-move: h1 price change +245% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 4263.7397,
+   "age_minutes": 11.9,
+   "pool_created_at": "2026-12-14T03:14:40Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "3pqT3FMhD3gVnQrHmoPDkZ7CZjAvRyeyamjWcYbGq55Z",
+   "base_symbol": "2027",
+   "base_token_address": "A6ZGeWBMuazsidVnBRC3AbVUmM4qBfqr7wj4TYf8pump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $9,400 < floor $15,000",
+    "R2-age: age 16m < 30m minimum",
+    "R3-activity: h1 unique traders 6 < 10",
+    "R5-volume: h24 volume $174 < $5,000",
+    "R6-price-move: h1 price change +199% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 9399.7497,
+   "age_minutes": 16.2,
+   "pool_created_at": "2026-12-14T03:10:21Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "3sN82C47zx48oT5DPmAqmo8Vjg1KUibWazDasKdUaeRK",
    "base_symbol": "SLUSD",
    "base_token_address": "92B5Ubkm5JBVGQeEeMnrkmmL6NpAGAirUua62BWAhZyJ",
@@ -617,16 +735,15 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 1575.8h > 72h scope",
-    "R3-activity: h1 transactions 11 < 20",
+    "R2-age: age 1576.3h > 72h scope",
     "R3-activity: h1 unique traders 1 < 10"
    ],
-   "reserve_in_usd": 727266188512.5,
-   "age_minutes": 94550.2,
+   "reserve_in_usd": 723975388975.9043,
+   "age_minutes": 94579.9,
    "pool_created_at": "2026-10-09T11:06:44Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
    "base_symbol": "SOL",
    "base_token_address": "So11111111111111111111111111111111111111112",
@@ -635,32 +752,34 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 5015436.7219,
-   "age_minutes": 327056.9,
+   "reserve_in_usd": 4993557.7929,
+   "age_minutes": 327086.6,
    "pool_created_at": "2026-05-01T00:00:00Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "4EVpNkiY7zSvkQCpvj5emG6Zc4AHz6uVmTwnTcsiAacp",
-   "base_symbol": "DREAM",
-   "base_token_address": "ADmLgNmjoa6SZvdF94JPMv76rsbzbZrrowDJQmFgsruM",
-   "dex": "pumpswap",
+   "run_id": "20261214T032621Z",
+   "pool_address": "4E5P38JKudAC7K7EaRtz3QiFgAzDoDzJP5hBmifLAAqw",
+   "base_symbol": "howzz",
+   "base_token_address": "Fc4eX1MBoS6YzHrxCLx1kd56YHs7QcD9CvhUFvYDpump",
+   "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $11,643 < floor $15,000",
-    "R2-age: age 8m < 30m minimum",
-    "R5-volume: h24 volume $1,266 < $5,000"
+    "R1-liquidity: reserve $3,445 < floor $15,000",
+    "R2-age: age 7m < 30m minimum",
+    "R3-activity: h1 unique traders 8 < 10",
+    "R5-volume: h24 volume $89 < $5,000",
+    "R6-price-move: h1 price change +169% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 11642.6282,
-   "age_minutes": 7.7,
-   "pool_created_at": "2026-12-14T02:49:13Z"
+   "reserve_in_usd": 3445.1521,
+   "age_minutes": 7.0,
+   "pool_created_at": "2026-12-14T03:19:36Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "4JVjwWfJt5QpsLJ2JxD44UxDRK52awV1RMKAZ6zTLmrn",
    "base_symbol": "UGR",
    "base_token_address": "FWDhZeQH11KP9Fd2KHDjmjhTr66zqnRdBvNzhaVXSUGR",
@@ -669,14 +788,15 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R3-activity: h1 unique traders 4 < 10"
+    "R3-activity: h1 transactions 0 < 20",
+    "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 17655945.4475,
-   "age_minutes": 52.9,
+   "reserve_in_usd": 17557377.9966,
+   "age_minutes": 82.6,
    "pool_created_at": "2026-12-14T02:04:00Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS",
    "base_symbol": "snowball",
    "base_token_address": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
@@ -685,34 +805,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 8649.0h > 72h scope"
+    "R2-age: age 8649.5h > 72h scope"
    ],
-   "reserve_in_usd": 106096.1128,
-   "age_minutes": 518938.3,
+   "reserve_in_usd": 109213.9316,
+   "age_minutes": 518968.0,
    "pool_created_at": "2025-12-18T17:58:34Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "4Y12aoZRF6Ywz8xnHqowCn3BetLe6Vj2bUAtsqFDmGgu",
-   "base_symbol": "CRAZYKOA",
-   "base_token_address": "6aFezmDUGintrXvQFviGPmZQiUEHBeU46SS35zPYd4fp",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $8,966 < floor $15,000",
-    "R2-age: age 15m < 30m minimum",
-    "R3-activity: h1 unique traders 6 < 10",
-    "R5-volume: h24 volume $152 < $5,000",
-    "R6-price-move: h1 price change +605% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 8965.5879,
-   "age_minutes": 15.4,
-   "pool_created_at": "2026-12-14T02:41:30Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "4bWTry7vJPDSnVtCRXmMqTXthmMc5qWvp8dWGbRVjg7w",
    "base_symbol": "GOTF",
    "base_token_address": "AuQeuWAPqoW7bauNcofWQoEhDTj37gfUWM9QPU33GoTF",
@@ -724,29 +824,12 @@
     "R3-activity: h1 transactions 2 < 20",
     "R3-activity: h1 unique traders 1 < 10"
    ],
-   "reserve_in_usd": 236393181.5136,
-   "age_minutes": 1266.9,
+   "reserve_in_usd": 235073474.5979,
+   "age_minutes": 1296.6,
    "pool_created_at": "2026-12-13T05:50:00Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "4ih3xekWsQbAU72WiUKkVPPYK5jMsj5yMTkdL37NdLY6",
-   "base_symbol": "FLOAT",
-   "base_token_address": "2soFDng5FRFaywyJkhE4A2QgJsnD1HhzeqfiKK2Xpump",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $13,112 < floor $15,000",
-    "R2-age: age 17m < 30m minimum"
-   ],
-   "reserve_in_usd": 13111.9231,
-   "age_minutes": 17.4,
-   "pool_created_at": "2026-12-14T02:39:29Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
    "base_symbol": "WBTC",
    "base_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
@@ -755,14 +838,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 251216.3045,
-   "age_minutes": 327054.3,
+   "reserve_in_usd": 250387.9074,
+   "age_minutes": 327084.0,
    "pool_created_at": "2026-05-01T00:02:37Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "4mHUCtuuwLTDn6yD8rMBo3ZdHitVcSz2kB2CSDgFmJUz",
    "base_symbol": "XPAY",
    "base_token_address": "F7Gk2MmYS7StQn5EwQURcJCAA5t51TsEPKDPoRkkApAy",
@@ -771,30 +854,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R5-volume: h24 volume/reserve 118x > 50x (wash-trade guard)"
+    "R5-volume: h24 volume/reserve 120x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 50234.5439,
-   "age_minutes": 903.3,
+   "reserve_in_usd": 51246.3544,
+   "age_minutes": 933.0,
    "pool_created_at": "2026-12-13T11:53:34Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "4teZuResrd8uACk3dgHXf9xLuwQy22BNNfBL3V9tq5Zm",
-   "base_symbol": "vVAULT",
-   "base_token_address": "4f88hQtyzRpmew5DaPgu9v9pQpXmnhh8sxiANSrJZ8d3",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 15m < 30m minimum"
-   ],
-   "reserve_in_usd": 68222.0697,
-   "age_minutes": 14.8,
-   "pool_created_at": "2026-12-14T02:42:07Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "4tgA77vUnDaTADqGJYhJYT1Qf8nnukxFGohoXR3tzPau",
    "base_symbol": "JupUSD",
    "base_token_address": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
@@ -803,14 +870,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 8218.9h > 72h scope"
+    "R2-age: age 8219.4h > 72h scope"
    ],
-   "reserve_in_usd": 3862191.7846,
-   "age_minutes": 493131.7,
+   "reserve_in_usd": 3866186.1158,
+   "age_minutes": 493161.4,
    "pool_created_at": "2026-01-05T16:05:12Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1",
    "base_symbol": "ANT",
    "base_token_address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
@@ -819,14 +886,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 585.6h > 72h scope"
+    "R2-age: age 586.1h > 72h scope"
    ],
-   "reserve_in_usd": 3224894.6124,
-   "age_minutes": 35135.0,
+   "reserve_in_usd": 3228021.1532,
+   "age_minutes": 35164.7,
    "pool_created_at": "2026-11-19T17:21:55Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
    "base_symbol": "cbBTC",
    "base_token_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
@@ -835,14 +902,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 18386.7h > 72h scope"
+    "R2-age: age 18387.2h > 72h scope"
    ],
-   "reserve_in_usd": 1373536.6809,
-   "age_minutes": 1103201.9,
+   "reserve_in_usd": 1364681.3954,
+   "age_minutes": 1103231.6,
    "pool_created_at": "2024-11-08T00:15:01Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW",
    "base_symbol": "ORDILINK",
    "base_token_address": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
@@ -854,12 +921,49 @@
     "R7-mint-authority: mint_authority=None (must be 'no')",
     "R8-freeze-authority: freeze_authority=None (must be 'no')"
    ],
-   "reserve_in_usd": 54190.6828,
-   "age_minutes": 616.1,
+   "reserve_in_usd": 54852.1516,
+   "age_minutes": 645.8,
    "pool_created_at": "2026-12-13T16:40:45Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "53Uf12eRFa6XUbdR2XwkoxLYh9PK8QyPwHMZFYC1Mr6X",
+   "base_symbol": "QRL",
+   "base_token_address": "FiHFSH2ekjPY2dXGvDgdZNF7iLQrygGwrTw7aG99pump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $3,681 < floor $15,000",
+    "R2-age: age 6m < 30m minimum",
+    "R3-activity: h1 unique traders 6 < 10",
+    "R5-volume: h24 volume $82 < $5,000",
+    "R6-price-move: h1 price change +190% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 3681.2385,
+   "age_minutes": 5.8,
+   "pool_created_at": "2026-12-14T03:20:46Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 20m < 30m minimum",
+    "R6-price-move: h1 price change +517% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 23758.9276,
+   "age_minutes": 20.0,
+   "pool_created_at": "2026-12-14T03:06:36Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "58yG5zP6Q7r3acUTcHMn3AHsVRKAQUhCaUdPG2Dg2kcN",
    "base_symbol": "VYN",
    "base_token_address": "J4LvZj7uHSwvCSf41V6gjza7SWJ76PfiYaw9VpcTov9r",
@@ -871,12 +975,32 @@
     "R3-activity: h1 transactions 0 < 20",
     "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 184235.5303,
-   "age_minutes": 401.8,
+   "reserve_in_usd": 184286.3544,
+   "age_minutes": 431.5,
    "pool_created_at": "2026-12-13T20:15:06Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "5AkNisv7d1hoPtML2dgsy62mPrer9Ck9AHUMwTgRiQK3",
+   "base_symbol": "BTCCLAWDE",
+   "base_token_address": "2wsrfb48UiWdU4kJUpzvNg27MZkWfTjtr1vWJFGfLoat",
+   "dex": "raydium-launchlab",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $10,548 < floor $15,000",
+    "R2-age: age 16m < 30m minimum",
+    "R3-activity: h1 transactions 7 < 20",
+    "R3-activity: h1 unique traders 5 < 10",
+    "R5-volume: h24 volume $488 < $5,000"
+   ],
+   "reserve_in_usd": 10548.3005,
+   "age_minutes": 15.8,
+   "pool_created_at": "2026-12-14T03:10:50Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "5C1LHFcG7kwpSxnjsrkMEP55jQbNCR2cfvpC7D89aGqM",
    "base_symbol": "UGR",
    "base_token_address": "7rZgmp9jbujV8EcjyQAP3vVY5Bw9ULTwib2RphfsRUGR",
@@ -885,15 +1009,32 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R3-activity: h1 transactions 14 < 20",
-    "R3-activity: h1 unique traders 4 < 10"
+    "R3-activity: h1 transactions 0 < 20",
+    "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 23894506.509,
-   "age_minutes": 887.8,
+   "reserve_in_usd": 23827307.8939,
+   "age_minutes": 917.5,
    "pool_created_at": "2026-12-13T12:09:08Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "5EGhD3qbkEg3Ui58kaPBPWGouzWyTH5BhCzevy8f1V2M",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "BZG3hAh3qfvS4KNU2Yyju8U921KGskETsGHh5nUCV1eW",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 3m < 30m minimum",
+    "R5-volume: h24 volume $4,033 < $5,000"
+   ],
+   "reserve_in_usd": 24639.2282,
+   "age_minutes": 2.6,
+   "pool_created_at": "2026-12-14T03:23:57Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "5GrAJNKmA76uMqZJw1Sw8LAQ9T6h5pjJABCGYe6Jsvtc",
    "base_symbol": "ZK256",
    "base_token_address": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
@@ -902,31 +1043,32 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $10,644 < floor $15,000",
-    "R5-volume: h24 volume/reserve 199x > 50x (wash-trade guard)"
+    "R1-liquidity: reserve $10,405 < floor $15,000",
+    "R5-volume: h24 volume/reserve 204x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 10643.8918,
-   "age_minutes": 1351.1,
+   "reserve_in_usd": 10405.4053,
+   "age_minutes": 1380.8,
    "pool_created_at": "2026-12-13T04:25:45Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "5NGrGHosinPt8RFMWSfmNAKbxFmsTbiRvLZx5291MPnx",
-   "base_symbol": "PEPE",
-   "base_token_address": "8LmqqvQQoq3fVCDqCwpXkZG6SAZyMdpFDDzo6DSiLR2d",
-   "dex": "pumpswap",
-   "source": "megafilter:volume",
+   "run_id": "20261214T032621Z",
+   "pool_address": "5Nw6uzGpuA1djxjWZrpgAr4mVnNXM3Ef5n7DgbAJPpoB",
+   "base_symbol": "Loopchy",
+   "base_token_address": "46vYGewednPT3HnJ5bSxRj4WBkofzN5AiZkbTuDsoueL",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R10-concentration: top 10 holders own 98.4% > 40%"
+    "R1-liquidity: reserve $3,840 < floor $15,000",
+    "R2-age: age 17m < 30m minimum"
    ],
-   "reserve_in_usd": 138709.8559,
-   "age_minutes": 66.3,
-   "pool_created_at": "2026-12-14T01:50:36Z"
+   "reserve_in_usd": 3840.3831,
+   "age_minutes": 17.3,
+   "pool_created_at": "2026-12-14T03:09:17Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "5Vft3zLgyn7MgVRDbDghUP9fQ21HBxQceLy4bdrGmfeJ",
    "base_symbol": "MONERO",
    "base_token_address": "HQ68QokPC1jNqBW8JGoSnkTYQw29NLBFnTSyXFjwtQW5",
@@ -935,15 +1077,15 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R3-activity: h1 transactions 9 < 20",
-    "R3-activity: h1 unique traders 5 < 10"
+    "R3-activity: h1 transactions 0 < 20",
+    "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 1686890558.9139,
-   "age_minutes": 415.5,
+   "reserve_in_usd": 1685770140.3856,
+   "age_minutes": 445.2,
    "pool_created_at": "2026-12-13T20:01:24Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
    "base_symbol": "CONCENTRIC",
    "base_token_address": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
@@ -952,45 +1094,68 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R5-volume: h24 volume/reserve 74x > 50x (wash-trade guard)"
+    "R1-liquidity: reserve $14,011 < floor $15,000",
+    "R5-volume: h24 volume/reserve 77x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 15094.9997,
-   "age_minutes": 1753.3,
+   "reserve_in_usd": 14010.6234,
+   "age_minutes": 1783.0,
    "pool_created_at": "2026-12-12T21:43:37Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "5d9xmjMgCi3MKeRkcNXo1nH26pjCEXEHVtmg3vvx6Si7",
+   "base_symbol": "kittylick",
+   "base_token_address": "h1nCejJmTNHNviEegajSCm5V8bT11sYyFaVHPQjpump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $4,824 < floor $15,000",
+    "R2-age: age 7m < 30m minimum",
+    "R3-activity: h1 unique traders 2 < 10",
+    "R5-volume: h24 volume $75 < $5,000",
+    "R6-price-move: h1 price change +280% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 4823.8341,
+   "age_minutes": 6.8,
+   "pool_created_at": "2026-12-14T03:19:49Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
    "base_symbol": "CALYPSO",
    "base_token_address": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
    "dex": "pumpswap",
    "source": "trending_pools",
    "verdict": "pass",
-   "score": 64.5,
+   "score": 65.0,
    "reasons": [],
-   "reserve_in_usd": 91198.2473,
-   "age_minutes": 3286.7,
+   "reserve_in_usd": 92522.2026,
+   "age_minutes": 3316.4,
    "pool_created_at": "2026-12-11T20:10:12Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "5gojZkCoccQzJ7pYMS2q3E2CjpjTQJ9F9EgnSaXmWvqq",
-   "base_symbol": "ROBLOXPAD",
-   "base_token_address": "GyySweMp6onrruaMxnwCYiLpNMuNn5NRcNrEpgWjcy6U",
-   "dex": "orca",
+   "run_id": "20261214T032621Z",
+   "pool_address": "5iaam2XQ66dtgs5JEFyYTogCFTrFDNAPbCYbnP3Bswqi",
+   "base_symbol": "2027",
+   "base_token_address": "BhBerVBUFdoVe4mfaYnsGGZivFdvMFvm2e13eaX4pump",
+   "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 17m < 30m minimum",
-    "R5-volume: h24 volume $1,153 < $5,000"
+    "R2-age: age 15m < 30m minimum",
+    "R3-activity: h1 unique traders 5 < 10",
+    "R5-volume: h24 volume $273 < $5,000",
+    "R6-price-move: h1 price change +452% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 32124.7607,
-   "age_minutes": 17.1,
-   "pool_created_at": "2026-12-14T02:39:47Z"
+   "reserve_in_usd": 15593.6487,
+   "age_minutes": 14.5,
+   "pool_created_at": "2026-12-14T03:12:04Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "5j91sbC1xm5A8bcGHBvNLNYjD3MSq1s2KvG2z3HpNho5",
    "base_symbol": "MCU",
    "base_token_address": "Ftm3P4CyEhyYnRBaiVDc96pmudUHtPTfEwYeNErUfMCU",
@@ -1003,48 +1168,11 @@
     "R3-activity: h1 unique traders 0 < 10"
    ],
    "reserve_in_usd": 237698349.1829,
-   "age_minutes": 1266.9,
+   "age_minutes": 1296.6,
    "pool_created_at": "2026-12-13T05:50:00Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "5jcnhyZExtmz4Z9GeUSezXnUJ2JGRUUkavGcJVk1GPWR",
-   "base_symbol": "BROK",
-   "base_token_address": "5cAgwjn6udZRfWTQxz2yKbvrGVhs1AYHN8AqVVy9A2Qv",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 9m < 30m minimum",
-    "R6-price-move: h1 price change +19194% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 27920.2715,
-   "age_minutes": 9.4,
-   "pool_created_at": "2026-12-14T02:47:28Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "5jnT4QuMHJhkbjmX4azga3szD1MmxxM2wrdDMr4H5VQ7",
-   "base_symbol": "DOOROC",
-   "base_token_address": "GJ5PguEu5Py2KPgbpbfcsZVCGQjEG26fqqK4g8yQpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $3,756 < floor $15,000",
-    "R2-age: age 12m < 30m minimum",
-    "R3-activity: h1 unique traders 7 < 10",
-    "R5-volume: h24 volume $88 < $5,000",
-    "R6-price-move: h1 price change +194% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 3755.9983,
-   "age_minutes": 11.6,
-   "pool_created_at": "2026-12-14T02:45:20Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
    "base_symbol": "SOL",
    "base_token_address": "So11111111111111111111111111111111111111112",
@@ -1053,52 +1181,50 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 2444949.8403,
-   "age_minutes": 327056.8,
+   "reserve_in_usd": 2434421.7737,
+   "age_minutes": 327086.5,
    "pool_created_at": "2026-05-01T00:00:06Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "5sBdSUB3Bqhm2igpV5wLkaV2WbDYj5gWsR7xZTqmEn1U",
-   "base_symbol": "Dots",
-   "base_token_address": "FUubVVongFBnK6g3pQUSUnhiSteEzN9SZcEfKsut1M2R",
+   "run_id": "20261214T032621Z",
+   "pool_address": "6HS4pdtxmQmCSErRcwQbLxqqaSwNdxZdNfEELwwxZqu2",
+   "base_symbol": "abundanti",
+   "base_token_address": "Cf3utC9cX8RjUYbf53kXRLq8nPPyb7E7J4JY99EKpump",
    "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $3,163 < floor $15,000",
-    "R2-age: age 12m < 30m minimum",
-    "R5-volume: h24 volume $1,013 < $5,000"
+    "R1-liquidity: reserve $3,507 < floor $15,000",
+    "R2-age: age 14m < 30m minimum",
+    "R3-activity: h1 unique traders 6 < 10",
+    "R5-volume: h24 volume $139 < $5,000",
+    "R6-price-move: h1 price change +177% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 3162.6071,
-   "age_minutes": 12.1,
-   "pool_created_at": "2026-12-14T02:44:49Z"
+   "reserve_in_usd": 3507.164,
+   "age_minutes": 14.4,
+   "pool_created_at": "2026-12-14T03:12:10Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "6YWxdDjmsq46rNHwKw9gsREr3iwAopftE3WRdaq99zFB",
-   "base_symbol": "CIP",
-   "base_token_address": "ZPfDwtSfpxwV3c6g5yQngcjRopmctsqYMcefH3kpump",
-   "dex": "pump-fun",
+   "run_id": "20261214T032621Z",
+   "pool_address": "6a2cRBZkxCWxbYo7s1ihXUwa8vpWmo2CFJo4rRwGPTFR",
+   "base_symbol": "Starknet",
+   "base_token_address": "9RZYzE1pHxaQXU8dBbQiNWsQhX54eCMEeTW5Pq7UX7oP",
+   "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $3,074 < floor $15,000",
-    "R2-age: age 6m < 30m minimum",
-    "R3-activity: h1 transactions 11 < 20",
-    "R3-activity: h1 unique traders 5 < 10",
-    "R5-volume: h24 volume $1,031 < $5,000"
+    "R2-age: age 20m < 30m minimum"
    ],
-   "reserve_in_usd": 3073.5864,
-   "age_minutes": 6.2,
-   "pool_created_at": "2026-12-14T02:50:42Z"
+   "reserve_in_usd": 120071.1867,
+   "age_minutes": 20.0,
+   "pool_created_at": "2026-12-14T03:06:34Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "6fteKNvMdv7tYmBoJHhj1jx6rHcEwC6RdSEmVpyS613J",
    "base_symbol": "syrupUSDC",
    "base_token_address": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
@@ -1107,46 +1233,16 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 13549.6h > 72h scope"
+    "R2-age: age 13550.1h > 72h scope",
+    "R3-activity: h1 transactions 14 < 20",
+    "R3-activity: h1 unique traders 8 < 10"
    ],
-   "reserve_in_usd": 4986128.5175,
-   "age_minutes": 812975.4,
+   "reserve_in_usd": 4985807.6501,
+   "age_minutes": 813005.1,
    "pool_created_at": "2025-05-28T13:21:28Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "6gH5gRMbtRGC61pbNnGvYLUFkSgdu7ji44n3AFZtrb4D",
-   "base_symbol": "ZOGE",
-   "base_token_address": "2wwgYhzZzVs8Bzn2V3MprEnrvGx6TzN4vbLKW3muYL6u",
-   "dex": "raydium-clmm",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 13m < 30m minimum"
-   ],
-   "reserve_in_usd": 41737.0147,
-   "age_minutes": 12.7,
-   "pool_created_at": "2026-12-14T02:44:14Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "6k7T3LHvWAUxa5mJUiLPVLkAPaabBMDTFy81v2ugaG7C",
-   "base_symbol": "\u65e9\u5b89\u66b4\u5bcc",
-   "base_token_address": "Fs1ipe9wPxM4XgHpfSoVoqXJcrQvjg1Z3c9F5SoDyAgS",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 2m < 30m minimum"
-   ],
-   "reserve_in_usd": 15125.4036,
-   "age_minutes": 2.4,
-   "pool_created_at": "2026-12-14T02:54:28Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
    "base_symbol": "HYPE",
    "base_token_address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
@@ -1155,14 +1251,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 448090.4505,
-   "age_minutes": 327056.9,
+   "reserve_in_usd": 446337.2604,
+   "age_minutes": 327086.6,
    "pool_created_at": "2026-05-01T00:00:02Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
    "base_symbol": "FAUCAT",
    "base_token_address": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
@@ -1171,32 +1267,33 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $8,883 < floor $15,000",
-    "R5-volume: h24 volume/reserve 73x > 50x (wash-trade guard)"
+    "R1-liquidity: reserve $8,920 < floor $15,000",
+    "R5-volume: h24 volume/reserve 71x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 8882.8752,
-   "age_minutes": 2093.6,
+   "reserve_in_usd": 8919.6941,
+   "age_minutes": 2123.3,
    "pool_created_at": "2026-12-12T16:03:15Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "74HZSHDe5G8rZjBkyANXTKF8Xtpo5bzPFDssnMrGG2LA",
-   "base_symbol": "Win",
-   "base_token_address": "9ALj4gorwCFh5spPNrKaDavNYEWmPEHkE1FVc5eatyYy",
+   "run_id": "20261214T032621Z",
+   "pool_address": "7A2ngQFvwfvgC5pgHC4HGpWMLDyRZgF2fS5qF4zD8apr",
+   "base_symbol": "Samsung",
+   "base_token_address": "EUXYSbisYkU7x8RT7jz7g5v95EPSMQrBrjeVcVXKafpR",
    "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 7m < 30m minimum",
-    "R6-price-move: h1 price change +219% beyond \u00b1150%"
+    "R1-liquidity: reserve $11,077 < floor $15,000",
+    "R2-age: age 5m < 30m minimum",
+    "R5-volume: h24 volume $4,306 < $5,000"
    ],
-   "reserve_in_usd": 22957.5436,
-   "age_minutes": 6.6,
-   "pool_created_at": "2026-12-14T02:50:18Z"
+   "reserve_in_usd": 11077.3086,
+   "age_minutes": 5.2,
+   "pool_created_at": "2026-12-14T03:21:23Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "7MgTN8xmKnJCSnjJEbzatfj4mCrqgSVZHDGxHRqAYnf4",
    "base_symbol": "\u9886\u5934\u7f8a",
    "base_token_address": "Fn2TnJz7xme7MkzbcYnaqktoNWaUwaFPfa97n77EzXRv",
@@ -1208,12 +1305,12 @@
     "R3-activity: h1 transactions 0 < 20",
     "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 83030.6554,
-   "age_minutes": 555.8,
+   "reserve_in_usd": 83111.3732,
+   "age_minutes": 585.5,
    "pool_created_at": "2026-12-13T17:41:08Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "7RcXH8Vqzh2Fkk9GvJbGpruUiuNXnvELnoJMRuXnaeG9",
    "base_symbol": "UGR",
    "base_token_address": "H5iNKHipTv4CKt6Fria2TAkfJaMMCYmhV5AFLwzQsUGR",
@@ -1225,12 +1322,12 @@
     "R3-activity: h1 transactions 0 < 20",
     "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 17635659.7183,
-   "age_minutes": 1151.1,
+   "reserve_in_usd": 17675154.7803,
+   "age_minutes": 1180.8,
    "pool_created_at": "2026-12-13T07:45:46Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "7UPnUKmBUa8VVSHUcZJzgdiwnUQES2WTZvz1Cq91FgBp",
    "base_symbol": "vVAULT",
    "base_token_address": "JykJfZWtJKQhS5vUYcp97eun8fD5D6kct2nntwYApmP",
@@ -1239,51 +1336,64 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 19m < 30m minimum"
+    "R5-volume: h24 volume/reserve 51x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 79937.4643,
-   "age_minutes": 19.4,
+   "reserve_in_usd": 95131.2139,
+   "age_minutes": 49.1,
    "pool_created_at": "2026-12-14T02:37:29Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "7ZqRmYiJUGtLzQQ8eHYsLNuozZfJfmnhmZMx6YFUsd6T",
-   "base_symbol": "Brain",
-   "base_token_address": "4RRcMGiWKvnZ84MzVUvM6vDPGcDbpw9QPXJw9rKEReEh",
-   "dex": "meteora-dbc",
+   "run_id": "20261214T032621Z",
+   "pool_address": "7aQsKckvXhZUuNrgNbjyDPujiF12XqYCom3NMBZzJUUP",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "4bqqd7rceWCH12EAXJMFMaH5HAtHwToFrowdF1XJdqw1",
+   "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 3m < 30m minimum",
-    "R5-volume: h24 volume $975 < $5,000",
-    "R6-price-move: h1 price change +497% beyond \u00b1150%"
+    "R2-age: age 5m < 30m minimum"
    ],
-   "reserve_in_usd": 30889.746,
-   "age_minutes": 2.5,
-   "pool_created_at": "2026-12-14T02:54:22Z"
+   "reserve_in_usd": 20642.2343,
+   "age_minutes": 4.8,
+   "pool_created_at": "2026-12-14T03:21:45Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "7j3bbKKNvzksdkGrN9fYEmFNnLf7YHjj2CnK6TSHqmpz",
-   "base_symbol": "TOAD",
-   "base_token_address": "GxYyzA1sPYamtdDA3RCaFoqe1hMQdigZ56qUJdTvpump",
-   "dex": "pump-fun",
+   "run_id": "20261214T032621Z",
+   "pool_address": "7dWwZYGcXL4Nwe6WHygt2ySQSemWADonmEcKVEa1hndQ",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "HUv7TQRB4hyGwX2zxmJTUU9fFbdbTWVsLE4LjqMkkeET",
+   "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $3,064 < floor $15,000",
-    "R2-age: age 10m < 30m minimum",
-    "R3-activity: h1 unique traders 6 < 10",
-    "R5-volume: h24 volume $111 < $5,000"
+    "R2-age: age 12m < 30m minimum",
+    "R6-price-move: h1 price change +287% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 3063.929,
-   "age_minutes": 10.3,
-   "pool_created_at": "2026-12-14T02:46:34Z"
+   "reserve_in_usd": 23276.1738,
+   "age_minutes": 12.1,
+   "pool_created_at": "2026-12-14T03:14:30Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "7rD9e8v68rYXxBH91vXsULqZrktNPr6hcFqZ4xGTCdGR",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "1vGCut1EUYW69jT56VD6HNx2jnucFYu5cRft3XNpump",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $6,382 < floor $15,000",
+    "R2-age: age 20m < 30m minimum"
+   ],
+   "reserve_in_usd": 6382.2295,
+   "age_minutes": 20.1,
+   "pool_created_at": "2026-12-14T03:06:27Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r",
    "base_symbol": "cbBTC",
    "base_token_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
@@ -1292,90 +1402,50 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 18388.3h > 72h scope"
+    "R2-age: age 18388.8h > 72h scope"
    ],
-   "reserve_in_usd": 1195957.8912,
-   "age_minutes": 1103298.9,
+   "reserve_in_usd": 1193553.8129,
+   "age_minutes": 1103328.6,
    "pool_created_at": "2024-11-07T22:38:00Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "87S7wdnXrZPgDGZ8wsxdGH7zTagszF7mKt6WKwJ1az6K",
-   "base_symbol": "ANIME",
-   "base_token_address": "6n8bF4ff3iUovwfMrGyRPyY6CaZr8RLGeHE3RViW5A1E",
+   "run_id": "20261214T032621Z",
+   "pool_address": "8Hjb4aVR4HAVVZttSraEpFMySnfULrDDt1pudzv8X1Zh",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "FwofdeSQD6g8o3tmVp6qqWgpTf57w3HaTrsrHUULnwgk",
    "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $14,410 < floor $15,000",
-    "R2-age: age 1m < 30m minimum"
+    "R2-age: age 5m < 30m minimum"
    ],
-   "reserve_in_usd": 14410.3469,
-   "age_minutes": 1.3,
-   "pool_created_at": "2026-12-14T02:55:33Z"
+   "reserve_in_usd": 65085.0415,
+   "age_minutes": 4.5,
+   "pool_created_at": "2026-12-14T03:22:04Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "8a9Uq8Lnt7x7PzcDTZdfHsbFtQajpdwBVDASm9XQiEVC",
+   "run_id": "20261214T032621Z",
+   "pool_address": "8kqWi4QZZQzMTfNTVRfgDzYHWfW2w1kiS3urxdetgJRR",
    "base_symbol": "2027",
-   "base_token_address": "BmSXfvUfnNryGvDdRrfoTxGm152KH7M7w6iQBjKEpump",
+   "base_token_address": "6mLaaesNcuLU4n2NgFmTuj1Xz6Xw6idzVBqmkD2Jpump",
    "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $5,938 < floor $15,000",
-    "R2-age: age 17m < 30m minimum",
-    "R3-activity: h1 unique traders 4 < 10",
-    "R5-volume: h24 volume $79 < $5,000",
-    "R6-price-move: h1 price change +365% beyond \u00b1150%"
+    "R1-liquidity: reserve $3,487 < floor $15,000",
+    "R2-age: age 7m < 30m minimum",
+    "R3-activity: h1 unique traders 6 < 10",
+    "R5-volume: h24 volume $303 < $5,000",
+    "R6-price-move: h1 price change +257% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 5937.5483,
-   "age_minutes": 17.3,
-   "pool_created_at": "2026-12-14T02:39:37Z"
+   "reserve_in_usd": 3486.5606,
+   "age_minutes": 6.5,
+   "pool_created_at": "2026-12-14T03:20:04Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "8fn2vYe7Duvef3273Bjx1bSZGjGW4N54TSwrqnp2kvFk",
-   "base_symbol": "pumpsey",
-   "base_token_address": "5r2gzbBBK83PUHSGzf68ARm4GRrGPSg6xNcHrrSRpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $3,183 < floor $15,000",
-    "R2-age: age 11m < 30m minimum",
-    "R3-activity: h1 transactions 7 < 20",
-    "R3-activity: h1 unique traders 3 < 10",
-    "R5-volume: h24 volume $32 < $5,000"
-   ],
-   "reserve_in_usd": 3182.9861,
-   "age_minutes": 11.2,
-   "pool_created_at": "2026-12-14T02:45:41Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "8hFNGVpu9BDmMX4ba5n1zD8aHaPrTMRNnYv3fx8cJgpR",
-   "base_symbol": "BetOnBlak",
-   "base_token_address": "8ar9nJfgc7nEG3TMt9x4eN8PYh9NYYw4pi5r3nhppump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $7,415 < floor $15,000",
-    "R2-age: age 13m < 30m minimum",
-    "R5-volume: h24 volume $331 < $5,000",
-    "R6-price-move: h1 price change +489% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 7415.2673,
-   "age_minutes": 13.1,
-   "pool_created_at": "2026-12-14T02:43:49Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
    "base_symbol": "SOL",
    "base_token_address": "So11111111111111111111111111111111111111112",
@@ -1384,82 +1454,85 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope",
-    "R4-sell-pressure: h1 sell share 74% > 65% (359 sells / 123 buys)",
-    "R5-volume: h24 volume/reserve 91x > 50x (wash-trade guard)"
+    "R2-age: age 5451.4h > 72h scope",
+    "R5-volume: h24 volume/reserve 88x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 93145.0728,
-   "age_minutes": 327056.9,
+   "reserve_in_usd": 92788.86,
+   "age_minutes": 327086.6,
    "pool_created_at": "2026-05-01T00:00:00Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "93K8ZYzkYEgiuRPg8mnvqazyK5TATXEvi931mDD3tBY6",
-   "base_symbol": "WIN",
-   "base_token_address": "Ggepxf7K8Wj7RkYXKNQn3R4BTpbgN6WugUrybwa65xMz",
+   "run_id": "20261214T032621Z",
+   "pool_address": "8zg2nhpdSf3jCZkeU5prq1UhNjpp4AozsA78Gnwa4gUC",
+   "base_symbol": "sol",
+   "base_token_address": "Hsy75QqVEwxLAYUa5AsKUGTepM8fgYB22CffouzBpump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $4,774 < floor $15,000",
+    "R2-age: age 10m < 30m minimum",
+    "R5-volume: h24 volume $131 < $5,000",
+    "R6-price-move: h1 price change +204% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 4774.1696,
+   "age_minutes": 9.5,
+   "pool_created_at": "2026-12-14T03:17:03Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "9Cg9KoKqd4U9TdK1JY1xiK9b9hVpzo344XtaQgCTajKJ",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "BnnHo4iCx6bT9kid3B5jfNyk7BYFun6G4Wr7M26s192q",
    "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 4m < 30m minimum"
+    "R2-age: age 17m < 30m minimum",
+    "R6-price-move: h1 price change +375% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 21201.4794,
-   "age_minutes": 4.3,
-   "pool_created_at": "2026-12-14T02:52:33Z"
+   "reserve_in_usd": 25350.3141,
+   "age_minutes": 17.3,
+   "pool_created_at": "2026-12-14T03:09:15Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "9Wk6E1rADcFCVdEmSgLEDfYpT53S2VzeR6dHrCYPKij2",
-   "base_symbol": "BCHAN",
-   "base_token_address": "767yLLP3QYKEtxduujeBqwTbWJvJZ8wdMZ9cVcsPbVmK",
-   "dex": "meteora-damm-v2",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 17m < 30m minimum"
-   ],
-   "reserve_in_usd": 37491.6464,
-   "age_minutes": 16.9,
-   "pool_created_at": "2026-12-14T02:39:59Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "9XHJ61PAoxWouaK93c1rQbjWk7HRHYRvrknQcFVMtFdT",
-   "base_symbol": "ADELIE",
-   "base_token_address": "3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump",
+   "run_id": "20261214T032621Z",
+   "pool_address": "9WvnGJMWXLLooCoNitavgvheoDdiQ7sGeQ82mSGpXRL2",
+   "base_symbol": "Win",
+   "base_token_address": "BHnjTE8J5G415Bcj1tFjjLPGazqLj6xPCAz1dV8EMTx4",
    "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 6m < 30m minimum",
-    "R6-price-move: h1 price change +157% beyond \u00b1150%"
+    "R1-liquidity: reserve $9,424 < floor $15,000",
+    "R2-age: age 14m < 30m minimum"
    ],
-   "reserve_in_usd": 30527.7164,
-   "age_minutes": 5.6,
-   "pool_created_at": "2026-12-14T02:51:16Z"
+   "reserve_in_usd": 9424.1662,
+   "age_minutes": 14.3,
+   "pool_created_at": "2026-12-14T03:12:20Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "9fyLifM8psjHwsn5fcijHLPZeMiakdTkktdktL3w9Nr6",
-   "base_symbol": "\u98a8\u6c34",
-   "base_token_address": "BiLHyj8oW9uHfy1EozJMQpPMM1CkgXuWAsxrjtWsLpSn",
+   "run_id": "20261214T032621Z",
+   "pool_address": "9egMSb3Rc84haWuf7foE61tHAKA1HroHSX6AbxH1PeQM",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "3yobtXEwPEhZ1ufAd25jptKyDdkVcYP7ukPedhbDhtPz",
    "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $12,249 < floor $15,000",
-    "R2-age: age 16m < 30m minimum"
+    "R1-liquidity: reserve $8,620 < floor $15,000",
+    "R2-age: age 6m < 30m minimum"
    ],
-   "reserve_in_usd": 12249.2314,
-   "age_minutes": 15.8,
-   "pool_created_at": "2026-12-14T02:41:03Z"
+   "reserve_in_usd": 8619.7052,
+   "age_minutes": 6.1,
+   "pool_created_at": "2026-12-14T03:20:27Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "9h3uCzZgz4n6HKNUWUiZDAr3GjrSrbpp2jqfeT2xagq6",
    "base_symbol": "UGR",
    "base_token_address": "6VWFSyAPdsD2hMEiUQoQbmiR95r5QFakk3Fo6W4ojLh",
@@ -1471,12 +1544,52 @@
     "R3-activity: h1 transactions 0 < 20",
     "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 109820.8706,
-   "age_minutes": 830.9,
+   "reserve_in_usd": 110169.7431,
+   "age_minutes": 860.6,
    "pool_created_at": "2026-12-13T13:05:59Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "9h4MzmVZaZhPu9BtbHbHzaAzCZvfUh6xPMSNe8d3Syfv",
+   "base_symbol": "solhorse",
+   "base_token_address": "E3nejNHBiKhc2RMkzhvaYHfEmpgJJBAQneD1KnR7pump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $3,179 < floor $15,000",
+    "R2-age: age 4m < 30m minimum",
+    "R3-activity: h1 transactions 4 < 20",
+    "R3-activity: h1 unique traders 2 < 10",
+    "R5-volume: h24 volume $23 < $5,000"
+   ],
+   "reserve_in_usd": 3179.3443,
+   "age_minutes": 3.9,
+   "pool_created_at": "2026-12-14T03:22:44Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "9rMkML1qrWpJyrokw9j1irRoRCXZJof3wYdY6HsEuFAL",
+   "base_symbol": "DICE",
+   "base_token_address": "6EuXfeLkhKkt2sXqoCHEggmLy6QY1bwrzWCv1DfYpump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $4,002 < floor $15,000",
+    "R2-age: age 13m < 30m minimum",
+    "R3-activity: h1 unique traders 4 < 10",
+    "R5-volume: h24 volume $58 < $5,000",
+    "R6-price-move: h1 price change +213% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 4002.4233,
+   "age_minutes": 12.8,
+   "pool_created_at": "2026-12-14T03:13:48Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
    "base_symbol": "PYUSD",
    "base_token_address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
@@ -1485,15 +1598,34 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 22295.8h > 72h scope",
-    "R4-sell-pressure: h1 sell share 97% > 65% (62 sells / 2 buys)"
+    "R2-age: age 22296.3h > 72h scope",
+    "R4-sell-pressure: h1 sell share 83% > 65% (58 sells / 12 buys)"
    ],
-   "reserve_in_usd": 15778787.3842,
-   "age_minutes": 1337750.9,
+   "reserve_in_usd": 15779105.88,
+   "age_minutes": 1337780.6,
    "pool_created_at": "2024-05-29T03:06:00Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "A5bpB7hY7XaCwmSMMiwSWJW9GPCdycRXunRbWuuZnk7M",
+   "base_symbol": "groyper",
+   "base_token_address": "3QRgnpv7DHwjoEYZdfZXu7rNdeTe6X9nFdUi3UHcpump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $7,019 < floor $15,000",
+    "R2-age: age 2m < 30m minimum",
+    "R5-volume: h24 volume $389 < $5,000",
+    "R6-price-move: h1 price change +677% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 7018.9869,
+   "age_minutes": 2.0,
+   "pool_created_at": "2026-12-14T03:24:37Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
    "base_symbol": "Punch",
    "base_token_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
@@ -1502,14 +1634,30 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 7481.9h > 72h scope"
+    "R2-age: age 7482.4h > 72h scope"
    ],
-   "reserve_in_usd": 330864.5933,
-   "age_minutes": 448915.8,
+   "reserve_in_usd": 322040.2102,
+   "age_minutes": 448945.5,
    "pool_created_at": "2026-02-05T09:01:05Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "A6QeCDcraod3WJGKnayZSZeYhkDKQdh7kmttWtQqyPas",
+   "base_symbol": "Win",
+   "base_token_address": "5TQjfhQ7ptBvy3g2xVA4FwWCWvx94Rt2wTeawGst5RBj",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 9m < 30m minimum"
+   ],
+   "reserve_in_usd": 21752.4938,
+   "age_minutes": 8.8,
+   "pool_created_at": "2026-12-14T03:17:45Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "A98T6KbEJwYEdeQu9D5xr8nXraRRhR8PrivxSZiTssFm",
    "base_symbol": "BRUME",
    "base_token_address": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
@@ -1518,67 +1666,125 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R5-volume: h24 volume/reserve 82x > 50x (wash-trade guard)"
+    "R5-volume: h24 volume/reserve 85x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 17694.9877,
-   "age_minutes": 952.8,
+   "reserve_in_usd": 17137.072,
+   "age_minutes": 982.5,
    "pool_created_at": "2026-12-13T11:04:06Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "AFWQk2nT2MDZGpPiYpddbhhLGAHVH2gSUGm8kSS6xAPG",
-   "base_symbol": "Win",
-   "base_token_address": "LdRK3mHdFVgwSx9AkVxGDamNTrdSTdXyZ2BmHkoPxtN",
+   "run_id": "20261214T032621Z",
+   "pool_address": "AAc26ATju3UKTGrzTEXqZ3Kav73ant7ujT3qiJyVWPzk",
+   "base_symbol": "ORG",
+   "base_token_address": "Xds4E8oyLe7G5tvbADvbmty3VG8iohZHt68jp38moon",
+   "dex": "moonshot",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $5,023 < floor $15,000",
+    "R2-age: age 7m < 30m minimum",
+    "R3-activity: h1 transactions 3 < 20",
+    "R3-activity: h1 unique traders 2 < 10",
+    "R5-volume: h24 volume $6 < $5,000"
+   ],
+   "reserve_in_usd": 5022.5297,
+   "age_minutes": 7.2,
+   "pool_created_at": "2026-12-14T03:19:22Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "AFpGcGZg2MmjcqDp6QPd5rTQASJ21bDKWSgMxSUfu3M1",
+   "base_symbol": "GTA6",
+   "base_token_address": "5eAVBhBCLeBhG76Ao4jVFFmwujXnWA9WFtaMgrUrpump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $10,359 < floor $15,000",
+    "R2-age: age 16m < 30m minimum",
+    "R3-activity: h1 unique traders 9 < 10",
+    "R5-volume: h24 volume $313 < $5,000",
+    "R6-price-move: h1 price change +726% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 10359.4394,
+   "age_minutes": 15.7,
+   "pool_created_at": "2026-12-14T03:10:54Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "ATKE7YDRw96avyggVtymgi9N15NqufWaiUwB97FomTAm",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "HBog6cbBPUpaD1LaEKBRktUoXc6aDE3chCchBM2qC999",
    "dex": "meteora-damm-v2",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
+    "R1-liquidity: reserve $3,655 < floor $15,000",
+    "R2-age: age 14m < 30m minimum",
+    "R5-volume: h24 volume $2,402 < $5,000"
+   ],
+   "reserve_in_usd": 3655.2338,
+   "age_minutes": 13.8,
+   "pool_created_at": "2026-12-14T03:12:47Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "AWXV4CRZcNTwn3wvBrw1jEhE32JAUK9cMoT58AL9w6Am",
+   "base_symbol": "STELLAR",
+   "base_token_address": "7ur7n2p6C7KUvvYmQAkEC9reD1yRPjfKUVfoAW45hXLM",
+   "dex": "raydium-clmm",
+   "source": "megafilter:volume",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R3-activity: h1 transactions 2 < 20",
+    "R3-activity: h1 unique traders 1 < 10"
+   ],
+   "reserve_in_usd": 1864753874.9168,
+   "age_minutes": 1357.0,
+   "pool_created_at": "2026-12-13T04:49:33Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "Abpxzqax6BUkuC7318s36tMSbk7m3PeB8Bvx6vKQygNG",
+   "base_symbol": "\u6211\u7f8a\u4f60\u554a",
+   "base_token_address": "CXpxAVngsRhigjw6kkGajyeUF8VbtoFRL7dYLr7ME1uV",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $13,264 < floor $15,000",
+    "R2-age: age 21m < 30m minimum"
+   ],
+   "reserve_in_usd": 13264.1663,
+   "age_minutes": 20.6,
+   "pool_created_at": "2026-12-14T03:05:58Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "AiahTJxMoDWqiUY32mK3ogexqpbUboDKELYRVFsZDALp",
+   "base_symbol": "DOOM",
+   "base_token_address": "BECdTqyDkxKJLZwbBJsJUnY22oH6NXuLjuuv5XtEpump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $4,336 < floor $15,000",
     "R2-age: age 12m < 30m minimum",
-    "R6-price-move: h1 price change +223% beyond \u00b1150%"
+    "R5-volume: h24 volume $1,700 < $5,000",
+    "R6-price-move: h1 price change +273% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 20240.7902,
-   "age_minutes": 11.9,
-   "pool_created_at": "2026-12-14T02:44:59Z"
+   "reserve_in_usd": 4336.4104,
+   "age_minutes": 12.3,
+   "pool_created_at": "2026-12-14T03:14:20Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "AQDcU2ywYMwmXjkJc4kC8xvyoP18prVmsUMF2YHDBKDh",
-   "base_symbol": "BTC",
-   "base_token_address": "zE49eQAwaUUSddju9SEyT5XdH2aQRdTYce22JEKETCH",
-   "dex": "meteora-dbc",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $4,356 < floor $15,000",
-    "R2-age: age 17m < 30m minimum",
-    "R6-price-move: h1 price change +194% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 4356.493,
-   "age_minutes": 17.2,
-   "pool_created_at": "2026-12-14T02:39:39Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "ATQ3MCcLDBSn97JnYu1xse3ndRQWshqTTaxUb1ttMMdd",
-   "base_symbol": "WIN",
-   "base_token_address": "8wCa5feYSQWwDpvuGv2zWjGQnufLuexMrhuiCUJV2656",
-   "dex": "meteora-damm-v2",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $3,878 < floor $15,000",
-    "R2-age: age 10m < 30m minimum",
-    "R5-volume: h24 volume $3,691 < $5,000"
-   ],
-   "reserve_in_usd": 3877.8661,
-   "age_minutes": 9.8,
-   "pool_created_at": "2026-12-14T02:47:06Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "Au4TtHmBJCPGBA5YU8XPZrYEpJt8noqn5ywSq2jntyEh",
    "base_symbol": "USQR",
    "base_token_address": "BMjGFFf8UhESRMstxQNfc65Wfd2KAAFQG2f2iiy7mVcA",
@@ -1589,14 +1795,50 @@
    "reasons": [
     "R3-activity: h1 transactions 1 < 20",
     "R3-activity: h1 unique traders 1 < 10",
-    "R5-volume: h24 volume/reserve 483x > 50x (wash-trade guard)"
+    "R5-volume: h24 volume/reserve 484x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 21970.3749,
-   "age_minutes": 738.1,
+   "reserve_in_usd": 21908.2314,
+   "age_minutes": 767.8,
    "pool_created_at": "2026-12-13T14:38:50Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "Au7vrPPFfjqxgXuJP4n1n37KbTXVdFTbdin2P1fb1e2v",
+   "base_symbol": "Win",
+   "base_token_address": "WpeNkYT1QrGvkGA1jVjzxJytYyqVu6Ya8kMhPwiRoCM",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 19m < 30m minimum"
+   ],
+   "reserve_in_usd": 28749.6126,
+   "age_minutes": 18.8,
+   "pool_created_at": "2026-12-14T03:07:46Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "B1yYLb7No4tb6tBubQAAQAfHBZkk2fj7Y3Q4fM5neByS",
+   "base_symbol": "HOHO",
+   "base_token_address": "2bBpxYQSqBNpLJcTFiagyVDJHrYK6A4BnXf5Wy4wMray",
+   "dex": "raydium-launchlab",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $5,373 < floor $15,000",
+    "R2-age: age 5m < 30m minimum",
+    "R3-activity: h1 transactions 1 < 20",
+    "R3-activity: h1 unique traders 1 < 10",
+    "R5-volume: h24 volume $0 < $5,000"
+   ],
+   "reserve_in_usd": 5372.751,
+   "age_minutes": 5.5,
+   "pool_created_at": "2026-12-14T03:21:07Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
    "base_symbol": "SI",
    "base_token_address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
@@ -1605,15 +1847,15 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 2003.2h > 72h scope",
+    "R2-age: age 2003.7h > 72h scope",
     "R3-activity: h1 unique traders 7 < 10"
    ],
-   "reserve_in_usd": 464283.431,
-   "age_minutes": 120191.9,
+   "reserve_in_usd": 462899.3097,
+   "age_minutes": 120221.6,
    "pool_created_at": "2026-09-21T15:45:01Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
    "base_symbol": "WBTC",
    "base_token_address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
@@ -1622,14 +1864,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 1498036.956,
-   "age_minutes": 327056.9,
+   "reserve_in_usd": 1489023.1022,
+   "age_minutes": 327086.6,
    "pool_created_at": "2026-05-01T00:00:02Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "BBCFxejoeUBnnmYxnsqAEw6BSavPPPu3tbwBAdhrK31K",
    "base_symbol": "CURSE",
    "base_token_address": "2MFw2QBwbNhSirbpXZ5YiJ98xiWKoEJRHEKCtRLrWFdH",
@@ -1638,14 +1880,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R10-concentration: top 10 holders own 95.1% > 40%"
+    "R10-concentration: top 10 holders own 92.5% > 40%"
    ],
-   "reserve_in_usd": 159468.7215,
-   "age_minutes": 83.2,
+   "reserve_in_usd": 172484.992,
+   "age_minutes": 112.9,
    "pool_created_at": "2026-12-14T01:33:44Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "BDiuEdvauhqMvSYeizjAvVpQx6yMgeW5YXBU1iMtqyn1",
    "base_symbol": "UOF",
    "base_token_address": "HfswWjJcjKgzvkhGJTLjT93QttLAVnPh1frAum1uTnof",
@@ -1657,12 +1899,12 @@
     "R3-activity: h1 transactions 2 < 20",
     "R3-activity: h1 unique traders 1 < 10"
    ],
-   "reserve_in_usd": 48670548.5543,
-   "age_minutes": 1310.8,
+   "reserve_in_usd": 48550730.3401,
+   "age_minutes": 1340.5,
    "pool_created_at": "2026-12-13T05:06:07Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y",
    "base_symbol": "SOL",
    "base_token_address": "So11111111111111111111111111111111111111112",
@@ -1671,30 +1913,15 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope",
+    "R4-sell-pressure: h1 sell share 66% > 65% (95 sells / 49 buys)"
    ],
-   "reserve_in_usd": 2139912.5967,
-   "age_minutes": 327056.8,
+   "reserve_in_usd": 2129143.9601,
+   "age_minutes": 327086.5,
    "pool_created_at": "2026-05-01T00:00:06Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "BTai2zR9b6PAm5nJvsp6GN18fHLNizfSGoyYw7sXa3KP",
-   "base_symbol": "ARBION",
-   "base_token_address": "4ZbRYzBwwsrDnt7wid53rQDaRoYBLkhTiy4HeFhFk1sD",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 13m < 30m minimum"
-   ],
-   "reserve_in_usd": 29767.2485,
-   "age_minutes": 12.6,
-   "pool_created_at": "2026-12-14T02:44:18Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
    "base_symbol": "AgenC",
    "base_token_address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
@@ -1703,14 +1930,47 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 187087.5005,
-   "age_minutes": 327051.4,
+   "reserve_in_usd": 181730.4044,
+   "age_minutes": 327081.1,
    "pool_created_at": "2026-05-01T00:05:27Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "BY35fXnquB6dF7X4p8Tsi11p7JLYVnH74xECW7HhSVKU",
+   "base_symbol": "KEEPR",
+   "base_token_address": "9E2X5kGk6HdWirX5CFqaozP91VnDn1DShwMkTeDt7WQv",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 16m < 30m minimum"
+   ],
+   "reserve_in_usd": 36577.8191,
+   "age_minutes": 16.0,
+   "pool_created_at": "2026-12-14T03:10:37Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "BZDzrjbgSjGfyETxf7AHHdPBbNayicyB8xGLti5xPoJx",
+   "base_symbol": "BURN",
+   "base_token_address": "B45mqvQ29BBNQrbWwDiZsuS1R3qr9Ns3FjyoieUvXX7J",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 3m < 30m minimum",
+    "R4-sell-pressure: h1 sell share 65% > 65% (835 sells / 448 buys)"
+   ],
+   "reserve_in_usd": 17869.8143,
+   "age_minutes": 2.7,
+   "pool_created_at": "2026-12-14T03:23:53Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8",
    "base_symbol": "hacked",
    "base_token_address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
@@ -1719,15 +1979,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 444.9h > 72h scope",
-    "R4-sell-pressure: h1 sell share 68% > 65% (68 sells / 32 buys)"
+    "R2-age: age 445.4h > 72h scope"
    ],
-   "reserve_in_usd": 26559.6809,
-   "age_minutes": 26692.9,
+   "reserve_in_usd": 25584.7105,
+   "age_minutes": 26722.6,
    "pool_created_at": "2026-11-25T14:04:01Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU",
    "base_symbol": "USDC",
    "base_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -1736,14 +1995,32 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 1692894.3857,
-   "age_minutes": 327055.9,
+   "reserve_in_usd": 1695733.1693,
+   "age_minutes": 327085.6,
    "pool_created_at": "2026-05-01T00:00:59Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "BeUeudDkd151w6AaKb9vSH4ixirAXLoNAk3TrAPRjVbL",
+   "base_symbol": "SECRETWARS",
+   "base_token_address": "BV5JvRCmyimpjCrYWucybmvtrtUAdpyy9xGCsazZpump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $4,617 < floor $15,000",
+    "R2-age: age 15m < 30m minimum",
+    "R5-volume: h24 volume $4,389 < $5,000"
+   ],
+   "reserve_in_usd": 4616.8945,
+   "age_minutes": 15.2,
+   "pool_created_at": "2026-12-14T03:11:21Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "BgkfAUTRV7B7YsAefnvqzruX27VnuHQiaHZ8us1E4xzf",
    "base_symbol": "STONK",
    "base_token_address": "6jGVBo2nYfCmRGhKUVsfNcwdBVsqQ4RsjwgLewhym39X",
@@ -1752,14 +2029,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R5-volume: h24 volume/reserve 97x > 50x (wash-trade guard)"
+    "R5-volume: h24 volume/reserve 99x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 30162.5947,
-   "age_minutes": 204.2,
+   "reserve_in_usd": 33775.6457,
+   "age_minutes": 233.9,
    "pool_created_at": "2026-12-13T23:32:42Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "BiFPfV4d8gG6q6Hhk5fvBrQMV7QwyRaQWNQGQGjouUGD",
    "base_symbol": "GAIA",
    "base_token_address": "A3mjxQazgH79zKJ1krjDb27qpYSDBqsL6HCEVcshaNMB",
@@ -1772,32 +2049,45 @@
     "R3-activity: h1 unique traders 0 < 10",
     "R5-volume: h24 volume/reserve 96x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 25890.8637,
-   "age_minutes": 1365.3,
+   "reserve_in_usd": 25958.8693,
+   "age_minutes": 1395.0,
    "pool_created_at": "2026-12-13T04:11:36Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "CMhweMbCTHw1GtVxkX4P4xZc98SjzHYQqwdqdHE5BT3G",
-   "base_symbol": "Steezy",
-   "base_token_address": "5g4U59zunLfnYsYyHdbFT8K3DoUzuyYw3BBiUZmjpump",
-   "dex": "pump-fun",
+   "run_id": "20261214T032621Z",
+   "pool_address": "BtQEevHFRXifcf4yFH5EpiTBohg4uuFm1JhA8im2vc1Q",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "2UPCFtgWjqiNDhsE9B2fPZ1WLwoGekxEiYyoPUV8pump",
+   "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $3,101 < floor $15,000",
-    "R2-age: age 18m < 30m minimum",
-    "R3-activity: h1 transactions 19 < 20",
-    "R3-activity: h1 unique traders 5 < 10",
-    "R6-price-move: h1 price change +186% beyond \u00b1150%"
+    "R1-liquidity: reserve $5,300 < floor $15,000",
+    "R2-age: age 13m < 30m minimum"
    ],
-   "reserve_in_usd": 3101.0247,
-   "age_minutes": 18.0,
-   "pool_created_at": "2026-12-14T02:38:55Z"
+   "reserve_in_usd": 5300.0802,
+   "age_minutes": 13.0,
+   "pool_created_at": "2026-12-14T03:13:33Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "BwNJma5cJzn9jobrsc4d7UuWHekjai1B7oUdRzRnVqAM",
+   "base_symbol": "SOL",
+   "base_token_address": "So11111111111111111111111111111111111111112",
+   "dex": "zerofi",
+   "source": "megafilter:volume",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 4933.1h > 72h scope"
+   ],
+   "reserve_in_usd": 419929.2293,
+   "age_minutes": 295985.1,
+   "pool_created_at": "2026-05-22T14:21:27Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "CRy5q5VjHXmpZKkNPwnDJ7W4mKnsr2Tmg81iGNGsEXzh",
    "base_symbol": "XPAY",
    "base_token_address": "GUT5vkNzvzrgpQRYjxEzTbHczhNwVAU3MQ3ZX7kpump",
@@ -1809,48 +2099,30 @@
     "R3-activity: h1 transactions 0 < 20",
     "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 73838.2435,
-   "age_minutes": 819.5,
+   "reserve_in_usd": 73928.1737,
+   "age_minutes": 849.2,
    "pool_created_at": "2026-12-13T13:17:21Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "CkZfoip3V7kLyuDvwu9rWZkDzwcCsHnEEVRFKhGPAyYV",
-   "base_symbol": "R.I.P LEE",
-   "base_token_address": "CdmVDVnvALLA4Wyf3k1T4Wc4GRb6rrLPJ1NtH2R7qrTh",
-   "dex": "pumpswap",
-   "source": "megafilter:volume",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R5-volume: h24 volume/reserve 89x > 50x (wash-trade guard)"
-   ],
-   "reserve_in_usd": 146618.3199,
-   "age_minutes": 133.0,
-   "pool_created_at": "2026-12-14T00:43:55Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "CtAJUzJqngpiPs5ZVEFSLynWNncMj5tZZWbr6YnDDD31",
-   "base_symbol": "PMELON",
-   "base_token_address": "8StHAAPwDwXu1EwPnW8AJmzg4nysowPm5pYpxE8Kpump",
+   "run_id": "20261214T032621Z",
+   "pool_address": "Co3R8kdUWBqFCPEhKJJbbmzNeTXp7MVPq9JmSnQNtMbH",
+   "base_symbol": "GROVE",
+   "base_token_address": "F3V7bh1o7Ju2gnZdwQYip3ZoWBDESsQK37LfYYKZpump",
    "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $4,029 < floor $15,000",
-    "R2-age: age 12m < 30m minimum",
-    "R3-activity: h1 unique traders 4 < 10",
-    "R5-volume: h24 volume $69 < $5,000",
-    "R6-price-move: h1 price change +196% beyond \u00b1150%"
+    "R1-liquidity: reserve $3,220 < floor $15,000",
+    "R2-age: age 5m < 30m minimum",
+    "R6-price-move: h1 price change +187% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 4028.6707,
-   "age_minutes": 12.3,
-   "pool_created_at": "2026-12-14T02:44:36Z"
+   "reserve_in_usd": 3220.3391,
+   "age_minutes": 5.1,
+   "pool_created_at": "2026-12-14T03:21:29Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
    "base_symbol": "SOL",
    "base_token_address": "So11111111111111111111111111111111111111112",
@@ -1859,31 +2131,66 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 14285459.2496,
-   "age_minutes": 327056.8,
+   "reserve_in_usd": 14229061.0358,
+   "age_minutes": 327086.5,
    "pool_created_at": "2026-05-01T00:00:06Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "D8axJ17HHfhUfxtCe7mH3JpX876XboijNqcejYzmVwNc",
-   "base_symbol": "BEAT",
-   "base_token_address": "7VkWf8NT1ZgvHTUA6casTaA2mtaBwBNjw9t7wyFZEZ6v",
-   "dex": "pumpswap",
+   "run_id": "20261214T032621Z",
+   "pool_address": "D7u7eWfdFW8Mj59Md5923wc6NYNjriYNCCHTmPep4NBp",
+   "base_symbol": "cap",
+   "base_token_address": "2UGW76AqFHDm8pWfJEqvMxUmgHZYAHy1mXiahXm15cap",
+   "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
+    "R1-liquidity: reserve $4,145 < floor $15,000",
     "R2-age: age 6m < 30m minimum",
-    "R6-price-move: h1 price change +1482200% beyond \u00b1150%"
+    "R6-price-move: h1 price change +301% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 134423.2492,
-   "age_minutes": 6.1,
-   "pool_created_at": "2026-12-14T02:50:47Z"
+   "reserve_in_usd": 4145.4546,
+   "age_minutes": 5.9,
+   "pool_created_at": "2026-12-14T03:20:44Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "D9focVVbPwFVhAJhqWEwFJ7Dsu2ePuJrpurE6H7ZYrhe",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "GvG6eGKz4MbxB55DpgxWCzobi4qqKJoACjLJKQqd1gAT",
+   "dex": "meteora-damm-v2",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 11m < 30m minimum",
+    "R6-price-move: h1 price change +265% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 27883.3944,
+   "age_minutes": 11.3,
+   "pool_created_at": "2026-12-14T03:15:18Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "D9kVTG8sN2BgWFUoRMddBwPgX6ubA5Q7zoTXKTcjfzvh",
+   "base_symbol": "ZUEKA",
+   "base_token_address": "E6CQDUoMweu3vev6XrhB8rufnhcDanH89dWGoWrhk4LE",
+   "dex": "meteora-damm-v2",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 4m < 30m minimum",
+    "R6-price-move: h1 price change +217% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 20170.16,
+   "age_minutes": 4.2,
+   "pool_created_at": "2026-12-14T03:22:23Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
    "base_symbol": "PENGUIN",
    "base_token_address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
@@ -1892,53 +2199,15 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 7951.5h > 72h scope",
-    "R4-sell-pressure: h1 sell share 67% > 65% (234 sells / 115 buys)"
+    "R2-age: age 7952.0h > 72h scope",
+    "R4-sell-pressure: h1 sell share 70% > 65% (349 sells / 148 buys)"
    ],
-   "reserve_in_usd": 212867.6106,
-   "age_minutes": 477087.7,
+   "reserve_in_usd": 227884.923,
+   "age_minutes": 477117.4,
    "pool_created_at": "2026-01-16T19:29:12Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "DRAiQxMvnET7s62km5a4nRiNa2d6YzonTdfCJd4GDQQn",
-   "base_symbol": "DOGE PAID",
-   "base_token_address": "AL1e1gFWuzPTSqjjft1rSPS6YJjsynvr5UQCGExWpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $4,371 < floor $15,000",
-    "R2-age: age 11m < 30m minimum",
-    "R3-activity: h1 unique traders 3 < 10",
-    "R5-volume: h24 volume $319 < $5,000",
-    "R6-price-move: h1 price change +247% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 4371.0529,
-   "age_minutes": 11.4,
-   "pool_created_at": "2026-12-14T02:45:29Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "DUaif19SmBDPAp5XDA782wTd68UeZ2jP67FT62EGsTw4",
-   "base_symbol": "Donut",
-   "base_token_address": "EmEsqjwzbwL1wjq2im7aGYdriVqq5yKWfqJNpwPMJHQb",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $3,783 < floor $15,000",
-    "R2-age: age 14m < 30m minimum",
-    "R5-volume: h24 volume $1,449 < $5,000"
-   ],
-   "reserve_in_usd": 3783.3882,
-   "age_minutes": 14.0,
-   "pool_created_at": "2026-12-14T02:42:56Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "DZ2vZJMLKt1cExzyFeyoGV3panTJufRFMiLXJKSa2mPP",
    "base_symbol": "JupUSD",
    "base_token_address": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
@@ -1947,31 +2216,35 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 8488.4h > 72h scope"
+    "R2-age: age 8488.9h > 72h scope",
+    "R3-activity: h1 transactions 15 < 20",
+    "R4-sell-pressure: h1 sell share 87% > 65% (13 sells / 2 buys)"
    ],
-   "reserve_in_usd": 3785240.8892,
-   "age_minutes": 509303.9,
+   "reserve_in_usd": 3782183.8342,
+   "age_minutes": 509333.6,
    "pool_created_at": "2025-12-25T10:33:01Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "DdzZ1PotLK4UapAsNCLmDdK7nBez7AKX4MJN5EJNzbjq",
-   "base_symbol": "ANIME",
-   "base_token_address": "6KP5sZjNxzQaqvs29tBhdzBt9c6WrDTJJZ4EAW95kYDu",
-   "dex": "meteora-damm-v2",
+   "run_id": "20261214T032621Z",
+   "pool_address": "DewSufSKc8BTrUkkAHWpVHiQzqASJB1Appt8B9vaK5f1",
+   "base_symbol": "2027",
+   "base_token_address": "En3ELx73Pr9FS7sjUMEaqf4CrDpv88PBcgR578G1pump",
+   "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $12,342 < floor $15,000",
-    "R2-age: age 1m < 30m minimum"
+    "R1-liquidity: reserve $3,450 < floor $15,000",
+    "R2-age: age 14m < 30m minimum",
+    "R3-activity: h1 unique traders 4 < 10",
+    "R5-volume: h24 volume $41 < $5,000"
    ],
-   "reserve_in_usd": 12341.7929,
-   "age_minutes": 1.3,
-   "pool_created_at": "2026-12-14T02:55:33Z"
+   "reserve_in_usd": 3450.1359,
+   "age_minutes": 13.8,
+   "pool_created_at": "2026-12-14T03:12:45Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
    "base_symbol": "PUNCH",
    "base_token_address": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
@@ -1983,48 +2256,31 @@
     "R3-activity: h1 transactions 0 < 20",
     "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 69089340.7157,
-   "age_minutes": 3950.1,
+   "reserve_in_usd": 67148709.7472,
+   "age_minutes": 3979.8,
    "pool_created_at": "2026-12-11T09:06:49Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "DqDBsjSiSKabzM9XHToy2YnzZBwux3a3j2Q76PTzEEyT",
-   "base_symbol": "ALBINO",
-   "base_token_address": "8k8pgXSZ8EumW87nY9sMFtAh1ED7faVaggjiSUgDHo5D",
+   "run_id": "20261214T032621Z",
+   "pool_address": "DyWjriCUeVWG2y6xEqgSFiAFaXfLCZ1qK1rKfFeBYyme",
+   "base_symbol": "WEIGHT",
+   "base_token_address": "BUyAccUsyJkmwuTZTEjVDX85q4ZHHP4A7LxVNBZ9pump",
    "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $3,051 < floor $15,000",
-    "R2-age: age 14m < 30m minimum",
-    "R5-volume: h24 volume $396 < $5,000",
-    "R6-price-move: h1 price change +204% beyond \u00b1150%"
+    "R2-age: age 5m < 30m minimum",
+    "R3-activity: h1 unique traders 6 < 10",
+    "R5-volume: h24 volume $2,693 < $5,000",
+    "R6-price-move: h1 price change +6489% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 3051.4684,
-   "age_minutes": 14.0,
-   "pool_created_at": "2026-12-14T02:42:55Z"
+   "reserve_in_usd": 80041.6515,
+   "age_minutes": 5.4,
+   "pool_created_at": "2026-12-14T03:21:09Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "Dr4jUVKHBZYXWwworMqKMM6U8F6DzsX8hgSct3PZTGn4",
-   "base_symbol": "CYBERCAT",
-   "base_token_address": "Ebb1DGkJtt7UwPNeq6FVapYZRfVn9zwGWGSZXCdh8xMX",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 18m < 30m minimum",
-    "R6-price-move: h1 price change +244% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 40569.2915,
-   "age_minutes": 18.4,
-   "pool_created_at": "2026-12-14T02:38:30Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "E5evykZ2Uw798gBHrQFek6g24ou14xwGk8gpD7RQw77c",
    "base_symbol": "NBR",
    "base_token_address": "S6ov52Gb7hDaHhQbjMKbt59kfHqJDDRyPc8AJxAWDa9",
@@ -2036,12 +2292,12 @@
     "R3-activity: h1 transactions 0 < 20",
     "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 101344.4958,
-   "age_minutes": 1322.1,
+   "reserve_in_usd": 101610.2635,
+   "age_minutes": 1351.8,
    "pool_created_at": "2026-12-13T04:54:50Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "E7g5wowF7tcqNgsdtBkrYxaR4vCKL1WpqUYtkskPRGya",
    "base_symbol": "MONERO",
    "base_token_address": "5rMsN4ndKBjfpid5cd3K5UMZWPNFq8wYras5bKua51Yk",
@@ -2050,87 +2306,35 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 139.6h > 72h scope",
-    "R3-activity: h1 transactions 8 < 20",
-    "R3-activity: h1 unique traders 4 < 10"
+    "R2-age: age 140.1h > 72h scope",
+    "R3-activity: h1 transactions 0 < 20",
+    "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 912764408.014,
-   "age_minutes": 8375.5,
+   "reserve_in_usd": 909635555.06,
+   "age_minutes": 8405.2,
    "pool_created_at": "2026-12-08T07:21:22Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "EFCHmQLhwbJjQXJgpSRcwWqmsBk9pqNXpfCY39fDixax",
-   "base_symbol": "$punch",
-   "base_token_address": "eRsPDqCwvMWrxc4L2zyFPr9rviMbUCrxm7tYNzFpump",
+   "run_id": "20261214T032621Z",
+   "pool_address": "E9Db6nMiDyibeVPbEG5Rz9zYa9urcio99uB6Hjbiz3xf",
+   "base_symbol": "JUMP",
+   "base_token_address": "3NNmjuCvSzAa3bG26h32WJCiujBtD5kS6KX7efaMpump",
    "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $3,174 < floor $15,000",
-    "R2-age: age 3m < 30m minimum",
-    "R3-activity: h1 unique traders 8 < 10",
-    "R5-volume: h24 volume $266 < $5,000",
-    "R6-price-move: h1 price change +156% beyond \u00b1150%"
+    "R1-liquidity: reserve $3,647 < floor $15,000",
+    "R2-age: age 17m < 30m minimum",
+    "R5-volume: h24 volume $186 < $5,000",
+    "R6-price-move: h1 price change +157% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 3174.465,
-   "age_minutes": 3.1,
-   "pool_created_at": "2026-12-14T02:53:47Z"
+   "reserve_in_usd": 3647.0157,
+   "age_minutes": 16.9,
+   "pool_created_at": "2026-12-14T03:09:42Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "EKiTy8vANDSyqtwY2YisZqewrqAPULGcacxWeEhGEXeN",
-   "base_symbol": "XMAS PEPE",
-   "base_token_address": "3ejdbsbaLQjB2Zgtmco1trqtp1sZfrU2BXfbdu4Qm1gh",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 14m < 30m minimum"
-   ],
-   "reserve_in_usd": 32704.6998,
-   "age_minutes": 13.9,
-   "pool_created_at": "2026-12-14T02:43:02Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "ELankj5toRNkkTbPQpb7jkBdeKTx9Dr9txJ16gMvypem",
-   "base_symbol": "ANIME",
-   "base_token_address": "Gv5pv7yFkdeVoqnKUQn5qsh3zuSoLbcAL5ikqQ9XHmN",
-   "dex": "raydium",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $11,721 < floor $15,000",
-    "R2-age: age 3m < 30m minimum"
-   ],
-   "reserve_in_usd": 11721.2185,
-   "age_minutes": 2.9,
-   "pool_created_at": "2026-12-14T02:54:00Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "EXEWPcznfxF8KyBLMypmREmsDVde9HZeypdHUWcbcMrd",
-   "base_symbol": "BEAT",
-   "base_token_address": "EESJ3DEJKEjh7a5scemg1eiyvewWQVZPq5hJxJ5UKDYX",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $10,251 < floor $15,000",
-    "R2-age: age 1m < 30m minimum",
-    "R5-volume: h24 volume $1,352 < $5,000"
-   ],
-   "reserve_in_usd": 10250.8496,
-   "age_minutes": 1.0,
-   "pool_created_at": "2026-12-14T02:55:56Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "EXWom7T6j3jM7vU8CFRA7Bxjdxi2woKmoSNscYxx2NgB",
    "base_symbol": "Stellar",
    "base_token_address": "8LFDt4QqGCeXJ85uGbatkhrbQYAHZXao9vtGRjZpyXLM",
@@ -2139,31 +2343,51 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R3-activity: h1 unique traders 1 < 10"
+    "R3-activity: h1 transactions 0 < 20",
+    "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 1887891349.8667,
-   "age_minutes": 1324.9,
+   "reserve_in_usd": 1886746953.3324,
+   "age_minutes": 1354.6,
    "pool_created_at": "2026-12-13T04:51:59Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "EYfrwLbk54Z8tvMFUtm5Yo23BLm6kU87KELJLALjNGEJ",
-   "base_symbol": "\u6c64\u5706",
-   "base_token_address": "GfUYM3YuuQp1RZzd1o5i3JjuxbpBJUnfTLDn6vmWCKS5",
+   "run_id": "20261214T032621Z",
+   "pool_address": "EZZXANs6r4hh9F8bF9fRQJKvg4RzcfyVQX3zEVQyEpDb",
+   "base_symbol": "sol",
+   "base_token_address": "BvAusFaVukwbyXX35mrAJfjPuPTvnFiaUujpxsdppump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $4,118 < floor $15,000",
+    "R2-age: age 9m < 30m minimum",
+    "R3-activity: h1 unique traders 2 < 10",
+    "R5-volume: h24 volume $159 < $5,000",
+    "R6-price-move: h1 price change +226% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 4118.3594,
+   "age_minutes": 9.2,
+   "pool_created_at": "2026-12-14T03:17:26Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "F7HBC6VW61DHpVuHZNcsfU6mB1wkbQGmcpWEvtmBgY1o",
+   "base_symbol": "NBR",
+   "base_token_address": "6RxGWmbjZ51dqJSUgVbLLBWR9CCH9y7S9gZyZax2tHxb",
    "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $11,362 < floor $15,000",
     "R2-age: age 2m < 30m minimum"
    ],
-   "reserve_in_usd": 11361.9716,
+   "reserve_in_usd": 86147.4271,
    "age_minutes": 1.9,
-   "pool_created_at": "2026-12-14T02:54:58Z"
+   "pool_created_at": "2026-12-14T03:24:41Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "FBAUhhoYtXrHvq2RrDhky234JM8Js3m3tn4ajGaWkyNE",
    "base_symbol": "TENEO",
    "base_token_address": "8ZmmiHB7RCjaSqZaGLzv5xZTFpbvSQ4scyqatuqDzgBa",
@@ -2172,14 +2396,34 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R5-volume: h24 volume/reserve 111x > 50x (wash-trade guard)"
+    "R5-volume: h24 volume/reserve 114x > 50x (wash-trade guard)"
    ],
-   "reserve_in_usd": 53699.0,
-   "age_minutes": 907.3,
+   "reserve_in_usd": 53879.5512,
+   "age_minutes": 937.0,
    "pool_created_at": "2026-12-13T11:49:37Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
+   "pool_address": "FHgL3qgUXu3HwfRJ8paYwfkjig4yU7bt4DikRSn4GgJf",
+   "base_symbol": "JUMP",
+   "base_token_address": "BvnbgK9x4QVFUH8XonYa4MjYbhH5DCjDfAbiRm7pump",
+   "dex": "pump-fun",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R1-liquidity: reserve $3,210 < floor $15,000",
+    "R2-age: age 18m < 30m minimum",
+    "R3-activity: h1 unique traders 8 < 10",
+    "R5-volume: h24 volume $280 < $5,000",
+    "R6-price-move: h1 price change +160% beyond \u00b1150%"
+   ],
+   "reserve_in_usd": 3210.2814,
+   "age_minutes": 18.0,
+   "pool_created_at": "2026-12-14T03:08:35Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
    "pool_address": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
    "base_symbol": "FLOAT",
    "base_token_address": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
@@ -2188,14 +2432,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 1108.7h > 72h scope"
+    "R2-age: age 1109.2h > 72h scope"
    ],
-   "reserve_in_usd": 206066.316,
-   "age_minutes": 66521.2,
+   "reserve_in_usd": 211655.3827,
+   "age_minutes": 66550.9,
    "pool_created_at": "2026-10-28T22:15:43Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
    "base_symbol": "ANT",
    "base_token_address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
@@ -2204,14 +2448,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 583.5h > 72h scope"
+    "R2-age: age 584.0h > 72h scope"
    ],
-   "reserve_in_usd": 247396.7934,
-   "age_minutes": 35011.7,
+   "reserve_in_usd": 247268.4205,
+   "age_minutes": 35041.4,
    "pool_created_at": "2026-11-19T19:25:09Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "FKf9idvALq9JUERae8KFwpckCukUB8epqqe1SpThsWYy",
    "base_symbol": "MONERO",
    "base_token_address": "FsxctzyfiFoHLjGkmew1is5grrBexeY5NHMnSFbL78UV",
@@ -2220,139 +2464,46 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 104.6h > 72h scope",
-    "R3-activity: h1 transactions 4 < 20",
-    "R3-activity: h1 unique traders 2 < 10"
+    "R2-age: age 105.1h > 72h scope",
+    "R3-activity: h1 transactions 6 < 20",
+    "R3-activity: h1 unique traders 3 < 10"
    ],
-   "reserve_in_usd": 812252321.8649,
-   "age_minutes": 6275.9,
+   "reserve_in_usd": 799434862.2529,
+   "age_minutes": 6305.6,
    "pool_created_at": "2026-12-09T18:20:57Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "FLfMPsmGbenDHyNJpLaNW9qj66H2WWKvFyHnYtbQF3e1",
-   "base_symbol": "JAM",
-   "base_token_address": "HTQyMHqRbnVqMW3iFi6fTXLMMSfeskXKWEJwmPULhoeH",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 16m < 30m minimum",
-    "R6-price-move: h1 price change +207% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 21406.3243,
-   "age_minutes": 16.0,
-   "pool_created_at": "2026-12-14T02:40:53Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "FPbA5TmDUNRJHJBdwSVS8iewQzkHVarePfmyECUcnUHD",
-   "base_symbol": "WEEDLEDIK",
-   "base_token_address": "5ToebTSPRzYXkhcMjcVKeD5A5QMBQpiXZXS2opwapump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $4,116 < floor $15,000",
-    "R2-age: age 8m < 30m minimum",
-    "R5-volume: h24 volume $686 < $5,000",
-    "R6-price-move: h1 price change +222% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 4115.5894,
-   "age_minutes": 7.7,
-   "pool_created_at": "2026-12-14T02:49:13Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "FQYJ5LuJWUosEyz2sb2vCeWMJ4zcqES5bqEC8fseBH7d",
-   "base_symbol": "Ansem",
-   "base_token_address": "E8dD2t994MgM23KuiwV8yC3xABFEfSN3mXiwGBaKpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $5,668 < floor $15,000",
-    "R2-age: age 14m < 30m minimum",
-    "R3-activity: h1 unique traders 4 < 10",
-    "R5-volume: h24 volume $55 < $5,000",
-    "R6-price-move: h1 price change +344% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 5667.6607,
-   "age_minutes": 14.3,
-   "pool_created_at": "2026-12-14T02:42:33Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "Fcce9NqZooYtsZH3FZNeCafKFzMCjyF5eQEwsFp7y1me",
-   "base_symbol": "UGR",
-   "base_token_address": "dhPA9FijgshuK7aG7VrgwY2qCxmxkxSvy2FUe2Wpump",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 4m < 30m minimum",
-    "R3-activity: h1 transactions 12 < 20"
-   ],
-   "reserve_in_usd": 2904005.1356,
-   "age_minutes": 3.8,
-   "pool_created_at": "2026-12-14T02:53:08Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
    "base_symbol": "Punch",
    "base_token_address": "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump",
    "dex": "pumpswap",
    "source": "trending_pools",
    "verdict": "pass",
-   "score": 48.4,
+   "score": 50.3,
    "reasons": [],
-   "reserve_in_usd": 49812.7892,
-   "age_minutes": 3873.7,
+   "reserve_in_usd": 49875.9078,
+   "age_minutes": 3903.4,
    "pool_created_at": "2026-12-11T10:23:09Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "FuWBy116ZVmgUCCS57iFoDLcGoZWo3gUc22F8JEQcJzo",
-   "base_symbol": "PRIVCO",
-   "base_token_address": "7C1sgTE7VLhgFg5Y9brmVGM2FRomqmCJKa8L3ZXkpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $3,209 < floor $15,000",
-    "R2-age: age 10m < 30m minimum",
-    "R3-activity: h1 transactions 6 < 20",
-    "R3-activity: h1 unique traders 5 < 10",
-    "R5-volume: h24 volume $37 < $5,000"
-   ],
-   "reserve_in_usd": 3208.9645,
-   "age_minutes": 9.9,
-   "pool_created_at": "2026-12-14T02:47:01Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "G1epAfwZe8vCrPbvG7ffCqBeZLKCNgZtJh959sEJdphH",
-   "base_symbol": "BEAT",
-   "base_token_address": "6fTQiv9Uh9fo5WvS3c3LyfASLUadznUjCPFRyzz75ajQ",
+   "run_id": "20261214T032621Z",
+   "pool_address": "GP6mZDvbcDCoZe22aEjrYmAqYX4aX5z6sqDnEdPuKbGL",
+   "base_symbol": "GORP",
+   "base_token_address": "DZXtkfm54zt3ZWUxa99QPoyH8jf9gwhyfgAUScsY4eQ7",
    "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 1m < 30m minimum"
+    "R2-age: age 4m < 30m minimum"
    ],
-   "reserve_in_usd": 90650.4442,
-   "age_minutes": 1.3,
-   "pool_created_at": "2026-12-14T02:55:38Z"
+   "reserve_in_usd": 27314.7069,
+   "age_minutes": 4.2,
+   "pool_created_at": "2026-12-14T03:22:26Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
    "base_symbol": "ZEC",
    "base_token_address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -2361,51 +2512,34 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope",
+    "R4-sell-pressure: h1 sell share 68% > 65% (450 sells / 212 buys)"
    ],
-   "reserve_in_usd": 3071164.3348,
-   "age_minutes": 327051.8,
+   "reserve_in_usd": 3051488.5327,
+   "age_minutes": 327081.5,
    "pool_created_at": "2026-05-01T00:05:06Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "Gdic7LE6Syp5CxM1iCUCw4g4fxotHkgWq2AgzAwwkYGF",
-   "base_symbol": "Fox",
-   "base_token_address": "FCQpb92mB9koQQqeUv2245YXxmX4FkSuTvcCmTfQpump",
+   "run_id": "20261214T032621Z",
+   "pool_address": "GpmevQYLjtoKWrgPLoWCNQvWUzjZPenPssd1pK2rDbKk",
+   "base_symbol": "wApe",
+   "base_token_address": "6p1jaw1VXBwLPgNRRc9sDEU6jP2tUT8Zur62qJSopump",
    "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $4,234 < floor $15,000",
-    "R2-age: age 17m < 30m minimum",
-    "R5-volume: h24 volume $909 < $5,000",
-    "R6-price-move: h1 price change +250% beyond \u00b1150%"
+    "R1-liquidity: reserve $4,785 < floor $15,000",
+    "R2-age: age 4m < 30m minimum",
+    "R5-volume: h24 volume $976 < $5,000",
+    "R6-price-move: h1 price change +231% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 4234.3137,
-   "age_minutes": 16.6,
-   "pool_created_at": "2026-12-14T02:40:20Z"
+   "reserve_in_usd": 4784.8888,
+   "age_minutes": 3.8,
+   "pool_created_at": "2026-12-14T03:22:47Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "H97yqZi3BW4s8sFpzSE1YjLDfdAaMSJQZeinuvSTFDDV",
-   "base_symbol": "Win",
-   "base_token_address": "GbYjHF587MnagPUbPG6EM94KbeDPcxqKu8sG3opkpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $4,826 < floor $15,000",
-    "R2-age: age 16m < 30m minimum",
-    "R6-price-move: h1 price change +302% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 4826.1031,
-   "age_minutes": 15.7,
-   "pool_created_at": "2026-12-14T02:41:11Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
    "base_symbol": "JOB",
    "base_token_address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
@@ -2414,14 +2548,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 1135.7h > 72h scope"
+    "R2-age: age 1136.2h > 72h scope"
    ],
-   "reserve_in_usd": 157449.8545,
-   "age_minutes": 68143.4,
+   "reserve_in_usd": 160328.6976,
+   "age_minutes": 68173.1,
    "pool_created_at": "2026-10-27T19:13:28Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "HDhWhQCBrSh9xNWmNtsTi86eWj3yCoEiaRodjgNydo1b",
    "base_symbol": "cbBTC",
    "base_token_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
@@ -2430,31 +2564,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 7625.9h > 72h scope"
+    "R2-age: age 7626.4h > 72h scope"
    ],
-   "reserve_in_usd": 147062.6756,
-   "age_minutes": 457554.8,
+   "reserve_in_usd": 146327.0381,
+   "age_minutes": 457584.5,
    "pool_created_at": "2026-01-30T09:02:05Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "HKppzLGYreb2ypep6AeCewf4Hb8KURzx36KYrHjS4Zuz",
-   "base_symbol": "WIN",
-   "base_token_address": "5EBn7i8iuiChXPqSbKXMm6jCkts19Y3HbQt4m6zPbnj5",
-   "dex": "pumpswap",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 14m < 30m minimum",
-    "R6-price-move: h1 price change +372% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 24397.6189,
-   "age_minutes": 14.0,
-   "pool_created_at": "2026-12-14T02:42:52Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "HQ1s21zMyzTq5bVr7xoDBZhtbDoXfQPcJ7Gv8Dsfk3SS",
    "base_symbol": "NBR",
    "base_token_address": "GT4DBVswLM6HsmjrUqTq6CkMJyVN2SNPjdDU1VgXyNBR",
@@ -2466,12 +2583,12 @@
     "R3-activity: h1 transactions 2 < 20",
     "R3-activity: h1 unique traders 1 < 10"
    ],
-   "reserve_in_usd": 239334830.3178,
-   "age_minutes": 1250.9,
+   "reserve_in_usd": 236179311.3197,
+   "age_minutes": 1280.6,
    "pool_created_at": "2026-12-13T06:06:01Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
    "base_symbol": "SOL",
    "base_token_address": "So11111111111111111111111111111111111111112",
@@ -2480,14 +2597,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 152684.8034,
-   "age_minutes": 327056.9,
+   "reserve_in_usd": 152426.5432,
+   "age_minutes": 327086.6,
    "pool_created_at": "2026-05-01T00:00:00Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
    "base_symbol": "MONERO",
    "base_token_address": "2HeAfXbSTiEhbW4ENtScdwYonXzf1CMt3NJQv4ZVtUg7",
@@ -2496,36 +2613,16 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 197.1h > 72h scope",
+    "R2-age: age 197.6h > 72h scope",
     "R3-activity: h1 transactions 0 < 20",
     "R3-activity: h1 unique traders 0 < 10"
    ],
-   "reserve_in_usd": 1839573025.8612,
-   "age_minutes": 11825.9,
+   "reserve_in_usd": 1830244813.8456,
+   "age_minutes": 11855.6,
    "pool_created_at": "2026-12-05T21:51:01Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "HdVV5qLe4rp9kmqKKzRZH1BMpxAXmznKTxzZiQkeaod9",
-   "base_symbol": "dogbaton",
-   "base_token_address": "B379PcMNUwtJUkE9kMVVYiJuDmW5Uda8JH5oCowFpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $3,932 < floor $15,000",
-    "R2-age: age 5m < 30m minimum",
-    "R3-activity: h1 unique traders 3 < 10",
-    "R5-volume: h24 volume $119 < $5,000",
-    "R6-price-move: h1 price change +207% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 3931.7371,
-   "age_minutes": 4.7,
-   "pool_created_at": "2026-12-14T02:52:14Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
    "base_symbol": "TWO",
    "base_token_address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -2534,14 +2631,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 110.8h > 72h scope"
+    "R2-age: age 111.3h > 72h scope"
    ],
-   "reserve_in_usd": 121163.7681,
-   "age_minutes": 6646.7,
+   "reserve_in_usd": 116327.2699,
+   "age_minutes": 6676.4,
    "pool_created_at": "2026-12-09T12:10:13Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
    "base_symbol": "WETH",
    "base_token_address": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
@@ -2550,14 +2647,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 2820773.8084,
-   "age_minutes": 327056.8,
+   "reserve_in_usd": 2806369.6587,
+   "age_minutes": 327086.5,
    "pool_created_at": "2026-05-01T00:00:04Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
    "base_symbol": "mihao",
    "base_token_address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
@@ -2566,51 +2663,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 1186.2h > 72h scope"
+    "R2-age: age 1186.7h > 72h scope"
    ],
-   "reserve_in_usd": 205506.1357,
-   "age_minutes": 71173.6,
+   "reserve_in_usd": 207728.764,
+   "age_minutes": 71203.3,
    "pool_created_at": "2026-10-25T16:43:15Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "HqxJjsPPhrEjGwQ2YwdgJXhWYJGhfYWy78WJgVKALYMy",
-   "base_symbol": "Ansem",
-   "base_token_address": "6Eet7TKXKEF3VGg1sEyFyNUbYu1W1akBHZDgNDvwpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $3,154 < floor $15,000",
-    "R2-age: age 8m < 30m minimum",
-    "R3-activity: h1 unique traders 5 < 10",
-    "R5-volume: h24 volume $29 < $5,000"
-   ],
-   "reserve_in_usd": 3153.9418,
-   "age_minutes": 8.0,
-   "pool_created_at": "2026-12-14T02:48:51Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "Hw3bhWVc34uMm37xFEnf1CmgcJhx7wVX8swDSAP69eyx",
-   "base_symbol": "VRL",
-   "base_token_address": "5bdDBUe4NzQHopkDEvJA9N4xGBpKrec3inrAi1k9Z5DG",
-   "dex": "meteora-damm-v2",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $4,041 < floor $15,000",
-    "R2-age: age 9m < 30m minimum",
-    "R5-volume: h24 volume $1,764 < $5,000"
-   ],
-   "reserve_in_usd": 4041.0724,
-   "age_minutes": 9.3,
-   "pool_created_at": "2026-12-14T02:47:33Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
    "base_symbol": "cbBTC",
    "base_token_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
@@ -2619,14 +2679,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 5450.9h > 72h scope"
+    "R2-age: age 5451.4h > 72h scope"
    ],
-   "reserve_in_usd": 2845136.4279,
-   "age_minutes": 327056.8,
+   "reserve_in_usd": 2835223.5115,
+   "age_minutes": 327086.5,
    "pool_created_at": "2026-05-01T00:00:05Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
    "base_symbol": "cbBTC",
    "base_token_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
@@ -2635,31 +2695,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 13335.5h > 72h scope"
+    "R2-age: age 13336.0h > 72h scope"
    ],
-   "reserve_in_usd": 141745.0203,
-   "age_minutes": 800131.4,
+   "reserve_in_usd": 140921.9097,
+   "age_minutes": 800161.1,
    "pool_created_at": "2025-06-06T11:25:30Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "HzeynMU2JNe4XCsfNafSWa8XhrMNiKWr9YMALkawcYiR",
-   "base_symbol": "DOGEBALL",
-   "base_token_address": "DJnjmZJjRmWiXRvVogphHMGrivuipRFELTLA4Yr6qFp1",
-   "dex": "bags-fm",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R2-age: age 2m < 30m minimum",
-    "R5-volume: h24 volume $508 < $5,000"
-   ],
-   "reserve_in_usd": 554330.9453,
-   "age_minutes": 2.3,
-   "pool_created_at": "2026-12-14T02:54:33Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "J2gBtnqvzBkWEeNHKrph5WRckxD1waWhVEjRUrUhGhjc",
    "base_symbol": "cbBTC",
    "base_token_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
@@ -2668,14 +2711,14 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R2-age: age 4346.7h > 72h scope"
+    "R2-age: age 4347.2h > 72h scope"
    ],
-   "reserve_in_usd": 213165.2284,
-   "age_minutes": 260799.5,
+   "reserve_in_usd": 212626.9845,
+   "age_minutes": 260829.2,
    "pool_created_at": "2026-06-16T00:17:24Z"
   },
   {
-   "run_id": "20261214T025633Z",
+   "run_id": "20261214T032621Z",
    "pool_address": "J6Ynpx9Fx5DXwRJacyCakTRKD7khEZGHN56CagdCMtyL",
    "base_symbol": "GTFS",
    "base_token_address": "8qPnv4ASeBWh1gVc3w46KtYgWgKAvXKsvMxb2dw3GTFS",
@@ -2684,106 +2727,79 @@
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R3-activity: h1 transactions 4 < 20",
-    "R3-activity: h1 unique traders 2 < 10"
+    "R3-activity: h1 transactions 2 < 20",
+    "R3-activity: h1 unique traders 1 < 10"
    ],
-   "reserve_in_usd": 52962147.1053,
-   "age_minutes": 1223.0,
+   "reserve_in_usd": 52666476.5137,
+   "age_minutes": 1252.7,
    "pool_created_at": "2026-12-13T06:33:56Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "JAkGDY7fCPpgjaaJ1AJCzPibToT8H6CdUWJRPM49FPYB",
-   "base_symbol": "UOF",
-   "base_token_address": "CQM38KwBJiBsPDmCeH2xEQrCUvDR9trSWNNakvLEH9S4",
-   "dex": "pumpswap",
-   "source": "megafilter:volume",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R3-activity: h1 transactions 0 < 20",
-    "R3-activity: h1 unique traders 0 < 10"
-   ],
-   "reserve_in_usd": 112384.7927,
-   "age_minutes": 1474.3,
-   "pool_created_at": "2026-12-13T02:22:38Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "M89dBByDG1rMrd2Sq1YqvaHJmKn9eZzWNUb6Mqh1sZE",
-   "base_symbol": "500x",
-   "base_token_address": "9e9M6cFRDQzrJZibNXHpKEAbnenczZMcM3a2mupXpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $4,456 < floor $15,000",
-    "R2-age: age 7m < 30m minimum",
-    "R5-volume: h24 volume $2,270 < $5,000",
-    "R6-price-move: h1 price change +258% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 4455.7914,
-   "age_minutes": 7.1,
-   "pool_created_at": "2026-12-14T02:49:48Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "iCck5aMEpzSQ8X3nxSHhi8UPSfa9HK8bHsj8qWZz9BY",
-   "base_symbol": "Win",
-   "base_token_address": "7TJq6qkiqGzaeq2y3213UMzPWqa8vzBHQpKjVQXJpump",
+   "run_id": "20261214T032621Z",
+   "pool_address": "LyaFWSsxDHYnGYHtpryHDAkQU1xFoXhHKYbm8TNk6Wo",
+   "base_symbol": "WEIGHTS",
+   "base_token_address": "4AkXv5EnMdJbhAtE6cstMtFAk1cHapiXE4a52GnMbzTP",
    "dex": "pumpswap",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $3,115 < floor $15,000",
+    "R2-age: age 3m < 30m minimum"
+   ],
+   "reserve_in_usd": 93422.4899,
+   "age_minutes": 2.5,
+   "pool_created_at": "2026-12-14T03:24:04Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "ignN3WUi7baKeFM6rE5jjNkgo9QbYnHvmapKjEZzH4W",
+   "base_symbol": "\u4e01\u672a",
+   "base_token_address": "7a5AGCuzLYWHmYbGuwGwu71ZQ4ZX5dd6dFQmLmCZHU6o",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
+    "R2-age: age 14m < 30m minimum"
+   ],
+   "reserve_in_usd": 107752.0556,
+   "age_minutes": 14.3,
+   "pool_created_at": "2026-12-14T03:12:16Z"
+  },
+  {
+   "run_id": "20261214T032621Z",
+   "pool_address": "r6rweoHaNTUqtjskH9NUMsSnYAMq29ZWx6oKzfeKPm9",
+   "base_symbol": "ARBION",
+   "base_token_address": "F41kVJTLaiTtJU4QcnuriuARYRhPnXbniW4QyAQbZg13",
+   "dex": "pumpswap",
+   "source": "megafilter:newest",
+   "verdict": "reject",
+   "score": null,
+   "reasons": [
     "R2-age: age 13m < 30m minimum"
    ],
-   "reserve_in_usd": 3114.6651,
-   "age_minutes": 12.7,
-   "pool_created_at": "2026-12-14T02:44:11Z"
+   "reserve_in_usd": 29822.3517,
+   "age_minutes": 13.3,
+   "pool_created_at": "2026-12-14T03:13:19Z"
   },
   {
-   "run_id": "20261214T025633Z",
-   "pool_address": "mMrjWPBD39aJ8NJaL2GzD9d2LUx5dTpWzouc9wr8vpa",
-   "base_symbol": "LEDGEND",
-   "base_token_address": "5E9vyq9NX77DE3NYDStPowbUE1vc5gLGKu4ZGSvJpump",
+   "run_id": "20261214T032621Z",
+   "pool_address": "uhPCNdnFnEAERqMXanmfo49Tf7468qD3VDszn7ZsHjg",
+   "base_symbol": "QUANTUMC",
+   "base_token_address": "BfgwsxdJ6oJY15qLZyYMQ4i3uKop6uoD7oxtbjEpE96C",
    "dex": "pump-fun",
    "source": "megafilter:newest",
    "verdict": "reject",
    "score": null,
    "reasons": [
-    "R1-liquidity: reserve $3,081 < floor $15,000",
-    "R2-age: age 7m < 30m minimum",
-    "R3-activity: h1 transactions 17 < 20",
-    "R3-activity: h1 unique traders 3 < 10",
-    "R5-volume: h24 volume $44 < $5,000"
+    "R1-liquidity: reserve $12,021 < floor $15,000",
+    "R2-age: age 15m < 30m minimum",
+    "R5-volume: h24 volume $909 < $5,000",
+    "R6-price-move: h1 price change +854% beyond \u00b1150%"
    ],
-   "reserve_in_usd": 3081.3861,
-   "age_minutes": 7.4,
-   "pool_created_at": "2026-12-14T02:49:32Z"
-  },
-  {
-   "run_id": "20261214T025633Z",
-   "pool_address": "x1GnXJqMQoKsMSbVBj3ekWUWiskTGymqaJgxb2Srhrf",
-   "base_symbol": "TRENCHER",
-   "base_token_address": "eLGcbhkvNn45C8ZbMsgSu52Woo8RPhqWajMxttcpump",
-   "dex": "pump-fun",
-   "source": "megafilter:newest",
-   "verdict": "reject",
-   "score": null,
-   "reasons": [
-    "R1-liquidity: reserve $6,096 < floor $15,000",
-    "R2-age: age 10m < 30m minimum",
-    "R3-activity: h1 transactions 19 < 20",
-    "R3-activity: h1 unique traders 3 < 10",
-    "R5-volume: h24 volume $69 < $5,000",
-    "R6-price-move: h1 price change +376% beyond \u00b1150%"
-   ],
-   "reserve_in_usd": 6095.5778,
-   "age_minutes": 10.3,
-   "pool_created_at": "2026-12-14T02:46:33Z"
+   "reserve_in_usd": 12020.9911,
+   "age_minutes": 15.1,
+   "pool_created_at": "2026-12-14T03:11:32Z"
   }
  ],
  "attribution": "Data by CoinGecko"
