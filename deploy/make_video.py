@@ -28,7 +28,7 @@ def font(path, size):
     return ImageFont.truetype(path, size)
 
 
-def screenshot(url, path, width=1400, height=5200):
+def screenshot(url, path, width=1400, height=7600):
     subprocess.run([str(CHROME), "--headless", "--no-sandbox", "--disable-gpu",
                     "--hide-scrollbars", f"--window-size={width},{height}",
                     f"--screenshot={path}", url],
@@ -117,18 +117,21 @@ def main():
     screenshot(f"file://{ROOT}/docs/index.html", full_path)
     full = Image.open(full_path)
 
+    # Crop offsets measured on the live dashboard 2026-12-15 (129 runs,
+    # 3 briefings shown). The page grows with briefing cards, so re-measure
+    # these if scenes drift from their captions.
     scenes = [
         (title_card(len(runs), judged, passed), 7),
         (scene_from_crop(full, 0,
                          "Roughly 20 new Solana pools appear every minute. Most are dust. "
                          "PoolScout reads the firehose so a human doesn't have to.", "scene-dash"), 18),
-        (scene_from_crop(full, 560,
+        (scene_from_crop(full, 440,
                          "Survivors get a briefing where every number names the CoinGecko "
                          "endpoint it came from. Nothing is estimated.", "scene-brief"), 26),
-        (scene_from_crop(full, 2350,
+        (scene_from_crop(full, 3980,
                          "Every rejection is logged with the exact rule and value that fired — "
                          "thin liquidity, live mint authority, sell pressure.", "scene-reject"), 26),
-        (scene_from_crop(full, 3650,
+        (scene_from_crop(full, 6180,
                          "Thirteen hard rules, applied the same way every run. "
                          "No model, no discretion, no trades.", "scene-rules"), 20),
         (terminal_card(), 24),
