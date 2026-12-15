@@ -46,10 +46,10 @@ a briefing for the survivors in which every number cites the CoinGecko API
 response it came from. It runs on a timer, unattended. It never trades.</p>
 </header>
 <div class="stats">
-<div class="stat"><b>117</b><span>scan runs</span></div>
-<div class="stat"><b>15272</b><span>pools judged</span></div>
+<div class="stat"><b>118</b><span>scan runs</span></div>
+<div class="stat"><b>15408</b><span>pools judged</span></div>
 <div class="stat"><b>326</b><span>passed all rules</span></div>
-<div class="stat"><b>20261215T092622Z</b><span>latest run (UTC)</span></div>
+<div class="stat"><b>20261215T095619Z</b><span>latest run (UTC)</span></div>
 </div>
 <h2>Latest briefings</h2>
 <p class="note">Run 20261215T082624Z (UTC)</p>
@@ -136,49 +136,51 @@ response it came from. It runs on a timer, unattended. It never trades.</p>
 <li>Note: honeypot status reported as &#x27;unknown&#x27; by CoinGecko</li>
 </ul>
 <p>Data by CoinGecko. Screening only — not financial advice.</p></div>
-<h2>Latest scan — 20261215T092622Z</h2>
-<p class="note">137 pools judged: 0 passed, 137 rejected. Full machine-readable log: <a href="data.json">data.json</a>.</p>
+<h2>Latest scan — 20261215T095619Z</h2>
+<p class="note">136 pools judged: 0 passed, 136 rejected. Full machine-readable log: <a href="data.json">data.json</a>.</p>
 <table><tr><th>Rejection rule</th><th class=num>Pools</th></tr>
-<tr><td>R2-age</td><td class=num>120</td></tr>
-<tr><td>R3-activity</td><td class=num>54</td></tr>
-<tr><td>R5-volume</td><td class=num>41</td></tr>
-<tr><td>R1-liquidity</td><td class=num>30</td></tr>
-<tr><td>R6-price-move</td><td class=num>21</td></tr>
-<tr><td>R4-sell-pressure</td><td class=num>10</td></tr>
-<tr><td>R7-mint-authority</td><td class=num>3</td></tr>
-<tr><td>R8-freeze-authority</td><td class=num>3</td></tr>
+<tr><td>R2-age</td><td class=num>119</td></tr>
+<tr><td>R3-activity</td><td class=num>43</td></tr>
+<tr><td>R5-volume</td><td class=num>35</td></tr>
+<tr><td>R1-liquidity</td><td class=num>33</td></tr>
+<tr><td>R6-price-move</td><td class=num>31</td></tr>
+<tr><td>R4-sell-pressure</td><td class=num>9</td></tr>
+<tr><td>R7-mint-authority</td><td class=num>4</td></tr>
+<tr><td>R8-freeze-authority</td><td class=num>4</td></tr>
 <tr><td>R10-concentration</td><td class=num>3</td></tr>
+<tr><td>R13-gt-score</td><td class=num>1</td></tr>
 <tr><td>R11-holders</td><td class=num>1</td></tr>
 </table>
 <h2>Rejected this run (sample)</h2><p class="note">First 25 rejections with the exact rule and value that fired. The complete log is in data.json and in the repo.</p>
 <table><tr><th>Token</th><th class=num>Reserve</th><th>Why it was rejected</th></tr>
-<tr><td>MU</td><td class=num>$3,748,621</td><td>R2-age: age 4219.2h &gt; 72h scope; R3-activity: h1 unique traders 7 &lt; 10</td></tr>
-<tr><td>SNOWHEEL</td><td class=num>$18,194</td><td>R2-age: age 19m &lt; 30m minimum</td></tr>
-<tr><td>USDT</td><td class=num>$1,086,214</td><td>R2-age: age 5481.4h &gt; 72h scope</td></tr>
-<tr><td>$CBOSS</td><td class=num>$4,041</td><td>R1-liquidity: reserve $4,041 &lt; floor $15,000; R2-age: age 14m &lt; 30m minimum; R5-volume: h24 volume $2,349 &lt; $5,000; R6-price-move: h1 price change +337% beyond ±150%</td></tr>
-<tr><td>ZEC</td><td class=num>$2,652,676</td><td>R2-age: age 5286.9h &gt; 72h scope; R4-sell-pressure: h1 sell share 89% &gt; 65% (177 sells / 22 buys)</td></tr>
-<tr><td>圣诞帽</td><td class=num>$32,575</td><td>R2-age: age 15m &lt; 30m minimum</td></tr>
-<tr><td>BROK</td><td class=num>$117,736</td><td>R2-age: age 73.3h &gt; 72h scope</td></tr>
-<tr><td>BALLCHY</td><td class=num>$10,956</td><td>R1-liquidity: reserve $10,956 &lt; floor $15,000; R2-age: age 12m &lt; 30m minimum; R5-volume: h24 volume $1,873 &lt; $5,000</td></tr>
-<tr><td>SNOWHEEL</td><td class=num>$5,164</td><td>R1-liquidity: reserve $5,164 &lt; floor $15,000; R2-age: age 9m &lt; 30m minimum; R5-volume: h24 volume $4,181 &lt; $5,000</td></tr>
-<tr><td>PUMP</td><td class=num>$17,490,956</td><td>R2-age: age 5481.4h &gt; 72h scope</td></tr>
-<tr><td>BROK</td><td class=num>$24,003</td><td>R2-age: age 2m &lt; 30m minimum</td></tr>
-<tr><td>BDOG</td><td class=num>$30,412</td><td>R5-volume: h24 volume/reserve 52x &gt; 50x (wash-trade guard)</td></tr>
-<tr><td>ETCHY</td><td class=num>$238,651</td><td>R2-age: age 588.9h &gt; 72h scope; R4-sell-pressure: h1 sell share 81% &gt; 65% (135 sells / 32 buys)</td></tr>
-<tr><td>TRUMP</td><td class=num>$3,132,690</td><td>R2-age: age 16706.5h &gt; 72h scope</td></tr>
-<tr><td>圣诞帽</td><td class=num>$16,796</td><td>R2-age: age 6m &lt; 30m minimum</td></tr>
-<tr><td>$doge</td><td class=num>$3,529</td><td>R1-liquidity: reserve $3,529 &lt; floor $15,000; R2-age: age 4m &lt; 30m minimum; R3-activity: h1 transactions 17 &lt; 20; R3-activity: h1 unique traders 4 &lt; 10; R5-volume: h24 volume $54 &lt; $5,000; R6-price-move: h1 price change +186% beyond ±150%</td></tr>
-<tr><td>mayhem</td><td class=num>$3,044</td><td>R1-liquidity: reserve $3,044 &lt; floor $15,000; R2-age: age 11m &lt; 30m minimum; R3-activity: h1 unique traders 2 &lt; 10; R5-volume: h24 volume $33 &lt; $5,000</td></tr>
-<tr><td>SLUSD</td><td class=num>$701,213,328,598</td><td>R2-age: age 1606.3h &gt; 72h scope; R3-activity: h1 transactions 0 &lt; 20; R3-activity: h1 unique traders 0 &lt; 10</td></tr>
-<tr><td>SOL</td><td class=num>$4,906,455</td><td>R2-age: age 5481.4h &gt; 72h scope</td></tr>
-<tr><td>NVDAx</td><td class=num>$2,201,426</td><td>R2-age: age 5481.4h &gt; 72h scope</td></tr>
-<tr><td>snowball</td><td class=num>$114,338</td><td>R2-age: age 8679.5h &gt; 72h scope</td></tr>
-<tr><td>ROCKET</td><td class=num>$4,567</td><td>R1-liquidity: reserve $4,567 &lt; floor $15,000; R2-age: age 18m &lt; 30m minimum; R5-volume: h24 volume $221 &lt; $5,000; R6-price-move: h1 price change +273% beyond ±150%</td></tr>
-<tr><td>Cowboy Cat</td><td class=num>$34,151</td><td>R2-age: age 17m &lt; 30m minimum</td></tr>
-<tr><td>WBTC</td><td class=num>$237,155</td><td>R2-age: age 5481.4h &gt; 72h scope</td></tr>
-<tr><td>スイ</td><td class=num>$56,700</td><td>R2-age: age 7m &lt; 30m minimum; R5-volume: h24 volume $2,886 &lt; $5,000; R6-price-move: h1 price change +807% beyond ±150%</td></tr>
+<tr><td>MU</td><td class=num>$3,751,831</td><td>R2-age: age 4219.7h &gt; 72h scope</td></tr>
+<tr><td>DYOR</td><td class=num>$20,288</td><td>R2-age: age 14m &lt; 30m minimum; R6-price-move: h1 price change +319% beyond ±150%</td></tr>
+<tr><td>USDT</td><td class=num>$1,084,692</td><td>R2-age: age 5481.9h &gt; 72h scope</td></tr>
+<tr><td>EIDEN</td><td class=num>$18,799</td><td>R2-age: age 9m &lt; 30m minimum; R6-price-move: h1 price change +213% beyond ±150%</td></tr>
+<tr><td>ZEC</td><td class=num>$2,637,750</td><td>R2-age: age 5287.4h &gt; 72h scope; R4-sell-pressure: h1 sell share 76% &gt; 65% (150 sells / 47 buys)</td></tr>
+<tr><td>BROK</td><td class=num>$114,472</td><td>R2-age: age 73.8h &gt; 72h scope</td></tr>
+<tr><td>PUMP</td><td class=num>$17,457,477</td><td>R2-age: age 5481.9h &gt; 72h scope</td></tr>
+<tr><td>PEPEAI</td><td class=num>$3,299</td><td>R1-liquidity: reserve $3,299 &lt; floor $15,000; R2-age: age 2m &lt; 30m minimum; R5-volume: h24 volume $346 &lt; $5,000; R6-price-move: h1 price change +267% beyond ±150%</td></tr>
+<tr><td>BDOG</td><td class=num>$34,660</td><td>R7-mint-authority: mint_authority=None (must be &#x27;no&#x27;); R8-freeze-authority: freeze_authority=None (must be &#x27;no&#x27;); R13-gt-score: gt_score 36 &lt; 40</td></tr>
+<tr><td>FOMOCAT</td><td class=num>$3,039</td><td>R1-liquidity: reserve $3,039 &lt; floor $15,000; R2-age: age 15m &lt; 30m minimum; R3-activity: h1 unique traders 4 &lt; 10; R5-volume: h24 volume $399 &lt; $5,000</td></tr>
+<tr><td>ETCHY</td><td class=num>$237,037</td><td>R2-age: age 589.3h &gt; 72h scope; R4-sell-pressure: h1 sell share 78% &gt; 65% (63 sells / 18 buys)</td></tr>
+<tr><td>TRUMP</td><td class=num>$3,142,865</td><td>R2-age: age 16707.0h &gt; 72h scope</td></tr>
+<tr><td>スイ</td><td class=num>$26,453</td><td>R2-age: age 13m &lt; 30m minimum</td></tr>
+<tr><td>SNOWHEEL</td><td class=num>$4,869</td><td>R1-liquidity: reserve $4,869 &lt; floor $15,000; R2-age: age 16m &lt; 30m minimum; R6-price-move: h1 price change +767% beyond ±150%</td></tr>
+<tr><td>EDGEKIT</td><td class=num>$27,886</td><td>R2-age: age 4m &lt; 30m minimum</td></tr>
+<tr><td>$HEEHEE$</td><td class=num>$4,338</td><td>R1-liquidity: reserve $4,338 &lt; floor $15,000; R2-age: age 1m &lt; 30m minimum; R3-activity: h1 transactions 15 &lt; 20; R3-activity: h1 unique traders 2 &lt; 10; R5-volume: h24 volume $77 &lt; $5,000; R6-price-move: h1 price change +254% beyond ±150%</td></tr>
+<tr><td>SLUSD</td><td class=num>$699,060,037,172</td><td>R2-age: age 1606.8h &gt; 72h scope; R3-activity: h1 transactions 0 &lt; 20; R3-activity: h1 unique traders 0 &lt; 10</td></tr>
+<tr><td>FHC</td><td class=num>$7,054</td><td>R1-liquidity: reserve $7,054 &lt; floor $15,000; R2-age: age 9m &lt; 30m minimum; R3-activity: h1 unique traders 7 &lt; 10; R5-volume: h24 volume $121 &lt; $5,000; R6-price-move: h1 price change +478% beyond ±150%</td></tr>
+<tr><td>COFFEE</td><td class=num>$10,177</td><td>R1-liquidity: reserve $10,177 &lt; floor $15,000; R2-age: age 3m &lt; 30m minimum; R5-volume: h24 volume $739 &lt; $5,000; R6-price-move: h1 price change +504% beyond ±150%</td></tr>
+<tr><td>SOL</td><td class=num>$4,889,318</td><td>R2-age: age 5481.9h &gt; 72h scope</td></tr>
+<tr><td>NVDAx</td><td class=num>$2,205,869</td><td>R2-age: age 5481.9h &gt; 72h scope</td></tr>
+<tr><td>snowball</td><td class=num>$127,017</td><td>R2-age: age 8680.0h &gt; 72h scope; R4-sell-pressure: h1 sell share 81% &gt; 65% (311 sells / 72 buys)</td></tr>
+<tr><td>WBTC</td><td class=num>$237,411</td><td>R2-age: age 5481.9h &gt; 72h scope</td></tr>
+<tr><td>ANT</td><td class=num>$3,137,231</td><td>R2-age: age 616.6h &gt; 72h scope</td></tr>
+<tr><td>cbBTC</td><td class=num>$1,320,041</td><td>R2-age: age 18417.7h &gt; 72h scope</td></tr>
 </table>
 <h2>Run history</h2><table><tr><th>Run (UTC)</th><th class=num>Scanned</th><th class=num>Rejected</th><th class=num>Passed</th><th class=num>API calls</th></tr>
+<tr><td class=mono>20261215T095619Z</td><td class=num>136</td><td class=num>136</td><td class=num>0</td><td class=num>13</td></tr>
 <tr><td class=mono>20261215T092622Z</td><td class=num>137</td><td class=num>137</td><td class=num>0</td><td class=num>12</td></tr>
 <tr><td class=mono>20261215T085620Z</td><td class=num>134</td><td class=num>134</td><td class=num>0</td><td class=num>11</td></tr>
 <tr><td class=mono>20261215T082624Z</td><td class=num>137</td><td class=num>136</td><td class=num>1</td><td class=num>11</td></tr>
@@ -198,7 +200,6 @@ response it came from. It runs on a timer, unattended. It never trades.</p>
 <tr><td class=mono>20261215T012629Z</td><td class=num>137</td><td class=num>137</td><td class=num>0</td><td class=num>13</td></tr>
 <tr><td class=mono>20261215T005621Z</td><td class=num>133</td><td class=num>133</td><td class=num>0</td><td class=num>11</td></tr>
 <tr><td class=mono>20261215T002628Z</td><td class=num>137</td><td class=num>136</td><td class=num>1</td><td class=num>13</td></tr>
-<tr><td class=mono>20261214T235621Z</td><td class=num>137</td><td class=num>137</td><td class=num>0</td><td class=num>15</td></tr>
 </table>
 <h2>The 13 rules</h2><table><tr><th>Rule</th><th>What it checks</th></tr>
 <tr><td><b>R1-liquidity</b> Liquidity floor</td><td>Pool reserve must be at least $15,000.</td></tr>
